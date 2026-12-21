@@ -1,1 +1,1287 @@
-<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>Coming soon</title><p>Coming soon.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Fantasy Football Punishment Wheel – Spin Last Place's Fate | Last Place Wheel</title>
+<meta name="description" content="Free fantasy football punishment wheel. Spin 12 classic last-place punishments or your own list, with a fair random spin. Unlock 150+ punishment ideas, a big-screen reveal and a Certificate of Shame.">
+<link rel="canonical" href="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e0f12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Last Place Wheel">
+<meta property="og:url" content="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/">
+<meta property="og:title" content="Fantasy Football Punishment Wheel – Spin Last Place's Fate">
+<meta property="og:description" content="Spin the wheel to decide your league's last-place punishment. Fair spin, 150+ ideas, big-screen reveal and a Certificate of Shame.">
+<meta property="og:image" content="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fantasy Football Punishment Wheel">
+<meta name="twitter:description" content="Spin to decide your league's last-place punishment. Free, fair and loud.">
+<meta name="twitter:image" content="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "name": "Last Place Wheel", "alternateName": "Fantasy Punishment Wheel", "url": "https://oferaltman11-spec.github.io/fantasy-punishment-wheel/" },
+    { "@type": "WebApplication", "name": "Fantasy Football Punishment Wheel", "url": "https://oferaltman11-spec.github.io/fantasy-punishment-wheel/",
+      "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any (runs in your web browser)",
+      "description": "A spinner wheel for picking your fantasy football league's last-place punishment, with a library of 150+ punishment ideas, a commissioner big-screen reveal and a printable Certificate of Shame.",
+      "offers": [
+        { "@type": "Offer", "name": "Free punishment wheel", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "League Pass (lifetime)", "price": "4.99", "priceCurrency": "USD" }
+      ] },
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "What is a fantasy football punishment wheel?", "acceptedAnswer": { "@type": "Answer", "text": "It's a spinner wheel loaded with last-place punishments. Instead of arguing about what the loser has to do, your league agrees on the options, spins the wheel and lets fate decide. You can use the 12 classic punishments, type your own, or build the wheel from your league's suggestions." } },
+      { "@type": "Question", "name": "Is the spin really random?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every slice has exactly the same chance. The result is picked with your browser's cryptographic random number generator the moment you spin, and the animation simply lands on it. Nobody, including us, can rig it." } },
+      { "@type": "Question", "name": "Is the punishment wheel free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Spinning the 12 classic punishments or your own list, unlimited spins and sharing the result are free with no sign-up. League Pass is a one-time $4.99 USD purchase that unlocks the 150+ punishment library, league branding, commissioner mode, the Certificate of Shame, result cards and the punishment draft." } },
+      { "@type": "Question", "name": "How do I do the reveal on a TV?", "acceptedAnswer": { "@type": "Answer", "text": "Open the site on a laptop connected to the TV (or cast your screen), enter the loser's name and start Commissioner Mode. It goes full screen with a drumroll and a long, dramatic slow-down before the punishment is revealed." } },
+      { "@type": "Question", "name": "What are good fantasy football punishments that aren't too much?", "acceptedAnswer": { "@type": "Answer", "text": "Mild classics include a league-picked profile picture for a week, a power ballad at karaoke, a love poem to the champion, wearing a rival jersey for a day, or taking the last pick of round one at next year's draft. The best punishments are funny, short-lived and something everyone agreed to before the season." } },
+      { "@type": "Question", "name": "Do we need accounts?", "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs in your browser and your wheel is saved on your own device. Nothing about your league is sent to a server." } },
+      { "@type": "Question", "name": "I bought League Pass on my phone. How do I use it on my laptop?", "acceptedAnswer": { "@type": "Answer", "text": "Open any locked feature on the other device, choose 'Already bought?' and enter the email you paid with. League Pass is yours for life on any device." } }
+    ] }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0f12; --bg2:#15171c; --panel:#17191e; --line:#2a2d35; --ink:#0e0f12;
+  --text:#f4f4ef; --muted:#a9adb7; --lime:#c6ff00; --lime-d:#a8d900; --red:#ff3b2f; --orange:#ff8a00;
+  --display:'Anton','Impact','Arial Narrow',sans-serif; --body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.5;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 28px,transparent 28px 56px);}
+a{color:var(--lime)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1160px;margin:0 auto;padding:0 1.1rem}
+
+/* header */
+header.top{display:flex;align-items:center;gap:.6rem;padding:.7rem 0;border-bottom:2px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--text);margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:.5px;text-transform:uppercase;line-height:1}
+.brand b span{color:var(--lime)}
+.nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:.9rem;padding:.45rem .6rem;border-radius:6px}
+.nav a:hover{background:#ffffff12}
+.pass-btn{background:var(--lime);color:var(--ink);border:0;font-weight:800;font-size:.82rem;padding:.5rem .8rem;border-radius:6px;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap}
+.pass-btn:hover{filter:brightness(1.08)}
+body.paid .pass-btn{background:transparent;color:var(--lime);border:2px solid var(--lime)}
+.icon-btn{width:38px;height:38px;border-radius:8px;border:2px solid var(--line);background:var(--bg2);display:grid;place-items:center;font-size:1rem}
+.icon-btn[aria-pressed="true"]{border-color:var(--lime)}
+@media (max-width:640px){.nav .hide-m{display:none}.brand b{font-size:1.1rem}.brand img{width:30px;height:30px}}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.4rem 1rem;padding:1rem 0 .6rem}
+h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.02;letter-spacing:.3px}
+h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:var(--muted);font-size:.95rem;max-width:520px}
+@media (max-width:640px){.hero{padding:.7rem 0 .2rem}.hero p{display:none}}
+
+/* main grid */
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:1.6rem;align-items:start;padding-bottom:2rem}
+@media (max-width:920px){.grid{grid-template-columns:1fr}}
+.stage{display:flex;flex-direction:column;align-items:center;gap:.9rem;min-width:0}
+.league-banner{font-family:var(--display);text-transform:uppercase;letter-spacing:1px;font-size:1.15rem;padding:.15rem .8rem;background:var(--red);color:#fff;transform:skew(-8deg);display:none}
+.league-banner.on{display:block}
+.wheel-box{position:relative;width:min(88vw,460px);aspect-ratio:1;margin-top:10px}
+.wheel-box canvas{width:100%;height:100%;display:block;border-radius:50%;cursor:pointer;touch-action:manipulation}
+.pointer{position:absolute;left:50%;top:-14px;width:44px;height:52px;transform:translateX(-50%);z-index:3;filter:drop-shadow(0 3px 3px rgba(0,0,0,.55));transform-origin:50% 20%}
+.pointer.tick{animation:tick .12s ease-out}
+@keyframes tick{0%{transform:translateX(-50%) rotate(0)}40%{transform:translateX(-50%) rotate(-14deg)}100%{transform:translateX(-50%) rotate(0)}}
+.spin-row{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;width:100%}
+.btn-spin{background:var(--lime);color:var(--ink);border:0;font-family:var(--display);font-size:1.6rem;letter-spacing:1px;text-transform:uppercase;padding:.55rem 2.6rem;border-radius:8px;box-shadow:0 5px 0 var(--lime-d),0 10px 24px rgba(198,255,0,.18);transition:transform .08s}
+.btn-spin:active{transform:translateY(3px);box-shadow:0 2px 0 var(--lime-d)}
+.btn-spin:disabled{opacity:.6;cursor:wait}
+.btn{background:var(--bg2);border:2px solid var(--line);color:var(--text);font-weight:700;font-size:.88rem;padding:.6rem .9rem;border-radius:8px;display:inline-flex;align-items:center;gap:.4rem;text-decoration:none}
+.btn:hover{border-color:#4a4f5c}
+.btn.hot{border-color:var(--red);color:#fff;background:linear-gradient(180deg,#ff3b2f22,transparent)}
+.lock{font-size:.72rem;background:#ffffff14;border-radius:4px;padding:1px 5px;font-weight:800;letter-spacing:.3px}
+body.paid .lock{display:none}
+.loser-row{display:flex;gap:.5rem;align-items:center;width:100%;max-width:460px}
+.loser-row label{font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);white-space:nowrap}
+.field{width:100%;background:var(--bg2);border:2px solid var(--line);border-radius:8px;padding:.55rem .7rem;font-size:.95rem;min-width:0}
+.field:focus{border-color:var(--lime);outline:none}
+
+/* result */
+.result{width:100%;max-width:460px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:1rem 1.1rem;display:none;position:relative;overflow:hidden}
+.result.on{display:block;animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.result::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:repeating-linear-gradient(115deg,var(--lime) 0 14px,var(--ink) 14px 28px)}
+.kicker{font-weight:800;font-size:.72rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--red)}
+.result h2{font-family:var(--display);font-weight:400;font-size:1.9rem;text-transform:uppercase;line-height:1.05;margin:.2rem 0 .35rem}
+.result p{color:#d6d8de;font-size:.93rem}
+.result .by{color:var(--muted);font-size:.8rem;margin-top:.3rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.history{width:100%;max-width:460px;font-size:.8rem;color:var(--muted)}
+.history ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}
+.history li{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:.15rem .6rem}
+
+/* panel */
+.panel{background:var(--panel);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#0b0c0f}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:.75rem .2rem;font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--lime)}
+.tabpane{padding:1rem;display:none}
+.tabpane.on{display:block}
+.row{display:flex;gap:.5rem}
+.add-btn{background:var(--lime);color:var(--ink);border:0;border-radius:8px;font-weight:800;padding:0 1rem;white-space:nowrap}
+.entries{list-style:none;margin:.8rem 0;display:grid;gap:.35rem;max-height:420px;overflow:auto;padding-right:2px}
+.entries li{display:flex;align-items:center;gap:.5rem;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:.25rem .3rem .25rem .55rem}
+.entries .sw{width:12px;height:12px;border-radius:3px;flex:none}
+.entries input{flex:1;min-width:0;background:transparent;border:0;padding:.35rem 0;font-size:.9rem}
+.entries input:focus{outline:none}
+.entries input:disabled{color:var(--muted);font-style:italic}
+.entries .del{background:none;border:0;color:var(--muted);font-size:1.15rem;width:32px;height:32px;border-radius:6px}
+.entries .del:hover{color:#fff;background:#ffffff14}
+.small-acts{display:flex;flex-wrap:wrap;gap:.4rem}
+.small-acts .btn{font-size:.78rem;padding:.4rem .6rem}
+.check{display:flex;align-items:center;gap:.5rem;font-size:.85rem;margin-top:.7rem}
+.check input{width:18px;height:18px;accent-color:var(--lime)}
+.hint{font-size:.78rem;color:var(--muted);margin-top:.5rem}
+textarea.field{min-height:120px;resize:vertical}
+
+/* library */
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.filters select,.filters input[type=search]{background:var(--bg2);border:2px solid var(--line);border-radius:8px;padding:.45rem .5rem;font-size:.85rem;width:100%}
+.filters .full{grid-column:1/-1}
+.chips{display:flex;gap:.35rem;flex-wrap:wrap;grid-column:1/-1}
+.chip{border:2px solid var(--line);background:var(--bg2);border-radius:20px;padding:.25rem .75rem;font-weight:800;font-size:.78rem;text-transform:uppercase}
+.chip[aria-pressed="true"].t1{border-color:#7fd1ff;color:#7fd1ff}
+.chip[aria-pressed="true"].t2{border-color:var(--orange);color:var(--orange)}
+.chip[aria-pressed="true"].t3{border-color:var(--red);color:var(--red)}
+.lib-meta{display:flex;justify-content:space-between;align-items:center;margin:.7rem 0 .4rem;font-size:.8rem;color:var(--muted);gap:.5rem;flex-wrap:wrap}
+.lib-list{list-style:none;display:grid;gap:.45rem;max-height:520px;overflow:auto;padding-right:2px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;display:grid;grid-template-columns:1fr auto;gap:.2rem .6rem;align-items:start}
+.card h3{font-size:.95rem;font-weight:800}
+.card p{grid-column:1/-1;font-size:.82rem;color:#c9ccd3}
+.card .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.3rem;font-size:.7rem;color:var(--muted)}
+.card .meta span{border:1px solid var(--line);border-radius:4px;padding:0 .35rem}
+.tier{font-weight:800;font-size:.66rem;text-transform:uppercase;letter-spacing:.5px;border-radius:4px;padding:1px 6px;margin-left:.3rem;vertical-align:2px}
+.tier.t1{background:#7fd1ff22;color:#7fd1ff}.tier.t2{background:#ff8a0022;color:var(--orange)}.tier.t3{background:#ff3b2f22;color:var(--red)}
+.card .plus{background:none;border:2px solid var(--line);color:var(--lime);border-radius:8px;width:36px;height:36px;font-size:1.2rem;font-weight:800}
+.card .plus:hover{border-color:var(--lime)}
+.card .plus[disabled]{color:var(--muted);cursor:default}
+.locked-card{text-align:center;border:2px dashed var(--red);border-radius:10px;padding:1rem;background:linear-gradient(180deg,#ff3b2f14,transparent)}
+.locked-card b{font-family:var(--display);font-weight:400;font-size:1.3rem;text-transform:uppercase;display:block}
+.blur{filter:blur(4px);pointer-events:none;user-select:none;opacity:.6}
+
+/* gated pane */
+.gate{border:2px dashed var(--line);border-radius:12px;padding:1rem;text-align:center;margin-top:.8rem}
+.gate h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.35rem}
+.gate p{color:var(--muted);font-size:.88rem;margin:.3rem 0 .8rem}
+.pane-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.3rem;margin-bottom:.3rem}
+.palettes{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;margin:.6rem 0}
+.pal{border:2px solid var(--line);border-radius:8px;background:var(--bg2);padding:.4rem;font-size:.72rem;font-weight:800;text-transform:uppercase}
+.pal[aria-pressed="true"]{border-color:var(--lime)}
+.pal i{display:flex;height:14px;border-radius:3px;overflow:hidden;margin-bottom:.3rem}
+.pal i s{flex:1}
+.colors{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;font-size:.82rem}
+.colors input[type=color]{width:44px;height:34px;border:2px solid var(--line);border-radius:6px;background:var(--bg2);padding:2px}
+label.lbl{display:block;font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:.8rem 0 .3rem}
+
+/* modals */
+.modal{position:fixed;inset:0;background:rgba(5,6,8,.82);z-index:50;display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(3px)}
+.modal.on{display:flex}
+.sheet{background:var(--panel);border:2px solid var(--line);border-radius:16px;width:100%;max-width:440px;max-height:92vh;overflow:auto;padding:1.4rem;position:relative}
+.sheet.wide{max-width:860px}
+.x{position:absolute;top:.6rem;right:.6rem;background:none;border:0;color:var(--muted);font-size:1.6rem;width:40px;height:40px;border-radius:8px}
+.x:hover{color:#fff;background:#ffffff12}
+.ua{text-align:center}
+.ua .badge{width:64px;height:64px;margin:0 auto .6rem;border-radius:50%;display:grid;place-items:center;font-size:1.9rem;background:#c6ff0016;border:2px solid var(--lime)}
+.ua h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1}
+.ua .sub{color:var(--muted);font-size:.92rem;margin:.4rem auto .9rem;max-width:330px}
+.perks{list-style:none;text-align:left;display:grid;gap:.4rem;max-width:330px;margin:0 auto 1.1rem;font-size:.88rem}
+.perks li{padding-left:1.5rem;position:relative}
+.perks li::before{content:"✓";position:absolute;left:0;color:var(--lime);font-weight:800}
+.cta{display:block;width:100%;background:var(--lime);color:var(--ink);border:0;border-radius:10px;padding:.85rem;font-weight:800;font-size:1.02rem;text-decoration:none;box-shadow:0 4px 0 var(--lime-d)}
+.cta:hover{filter:brightness(1.06)}
+.note{font-size:.74rem;color:var(--muted);margin-top:.5rem}
+.divider{display:flex;align-items:center;gap:.6rem;margin:1.2rem 0 .7rem;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.ua-form{display:flex;border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.ua-form:focus-within{border-color:var(--lime)}
+.ua-form input{flex:1;min-width:0;background:transparent;border:0;padding:.7rem .8rem;font-size:.95rem}
+.ua-form input:focus{outline:none}
+.ua-form button{background:#ffffff10;border:0;border-left:2px solid var(--line);padding:0 1rem;font-weight:800}
+.ua-form button:disabled{opacity:.6}
+.err{min-height:1.2em;font-size:.8rem;color:#ff7a70;margin-top:.4rem;text-align:left}
+.foot{font-size:.76rem;color:var(--muted);margin-top:.6rem}
+.foot a{color:var(--muted)}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,160%);background:#f4f4ef;color:var(--ink);border-radius:10px;padding:.75rem 1rem;font-weight:700;font-size:.9rem;z-index:90;max-width:min(92vw,520px);display:flex;gap:.8rem;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .3s}
+#toast.on{transform:translate(-50%,0)}
+#toast button{background:var(--ink);color:#fff;border:0;border-radius:6px;padding:.35rem .7rem;font-weight:800;white-space:nowrap}
+
+/* commissioner mode */
+.cm{position:fixed;inset:0;z-index:60;background:radial-gradient(ellipse at 50% -10%,#2b3140 0%,#0b0c0f 55%,#050507 100%);display:none;flex-direction:column;align-items:center;justify-content:center;gap:1.2vh;padding:2vh 2vw;overflow:hidden}
+.cm.on{display:flex}
+.cm::before{content:"";position:absolute;inset:-20%;background:conic-gradient(from 200deg at 50% -5%,transparent 0 10deg,rgba(255,255,255,.06) 12deg 20deg,transparent 22deg 40deg,rgba(255,255,255,.05) 42deg 48deg,transparent 50deg);pointer-events:none}
+.cm-top{position:absolute;top:1rem;right:1rem;display:flex;gap:.5rem;z-index:5}
+.cm-head{text-align:center;z-index:1}
+.cm-league{display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:2px;font-size:clamp(1rem,2.4vh,1.6rem);background:var(--red);color:#fff;padding:.1rem 1rem;transform:skew(-8deg)}
+.cm-head h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,6vh,4.2rem);line-height:1;margin-top:.4rem}
+.cm-loser{font-size:clamp(1rem,2.6vh,1.6rem);color:var(--muted);margin-top:.2rem}
+.cm-loser b{color:var(--lime)}
+.cm-wheel{position:relative;width:min(62vh,88vw);aspect-ratio:1;z-index:1}
+.cm-wheel canvas{width:100%;height:100%;display:block}
+.cm-wheel .pointer{width:8%;height:10%;top:-4%}
+.cm-go{z-index:1;font-size:clamp(1.4rem,3.4vh,2.2rem)}
+.cm-reveal{position:absolute;inset:0;z-index:4;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4vw;background:rgba(5,6,8,.78);backdrop-filter:blur(6px)}
+.cm-reveal.on{display:flex}
+.cm-reveal .kicker{font-size:clamp(.9rem,2.2vh,1.3rem)}
+.cm-reveal h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,10vh,7rem);line-height:.98;color:var(--lime);margin:.6rem 0;max-width:16ch;animation:slam .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes slam{from{transform:scale(2.4);opacity:0}to{transform:none;opacity:1}}
+.cm-reveal p{font-size:clamp(1rem,2.6vh,1.6rem);max-width:46ch;color:#e3e5ea}
+.cm-reveal .acts{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.4rem}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:70;width:100vw;height:100vh}
+
+/* draft */
+.draft-step{display:none}.draft-step.on{display:block}
+.draft-step h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.8rem;line-height:1.05}
+.pass-screen{text-align:center;padding:1rem 0}
+.pass-screen .big{font-size:3.4rem}
+
+/* cert/card */
+.preview{width:100%;border-radius:8px;border:2px solid var(--line);background:#000;display:block}
+.cert-grid{display:grid;grid-template-columns:260px 1fr;gap:1rem;align-items:start}
+@media (max-width:720px){.cert-grid{grid-template-columns:1fr}}
+.cert-grid .field{margin-bottom:.1rem;font-size:.9rem;padding:.45rem .6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+#printArea{display:none}
+@media print{
+  @page{size:landscape;margin:.35in}
+  body{background:#fff!important}
+  body>*:not(#printArea){display:none!important}
+  #printArea{display:block!important}
+  #printArea img{width:100%;height:auto}
+}
+
+/* content */
+.content{border-top:2px solid var(--line);padding:2.2rem 0 1rem;max-width:780px}
+.content h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1.05;margin:2rem 0 .6rem}
+.content h2:first-child{margin-top:0}
+.content h3{font-size:1.05rem;font-weight:800;margin:1.2rem 0 .4rem}
+.content p,.content li{color:#d3d6dc;margin-bottom:.6rem}
+.content ol,.content ul{padding-left:1.3rem}
+.idea-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:.6rem 0 1rem}
+@media (max-width:720px){.idea-tiers{grid-template-columns:1fr}}
+.idea-tiers div{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.idea-tiers h3{margin:0 0 .3rem}
+.idea-tiers ul{padding-left:1.1rem;font-size:.9rem}
+.template{background:var(--panel);border-left:4px solid var(--lime);border-radius:8px;padding:.9rem 1rem;font-size:.92rem;color:#e6e8ec;white-space:pre-line}
+.safe{background:#c6ff000f;border:2px solid #c6ff0040;border-radius:12px;padding:.9rem 1rem;margin:1.2rem 0}
+.safe b{color:var(--lime)}
+details{border-top:1px solid var(--line);padding:.85rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:.5rem}
+footer.bottom{border-top:2px solid var(--line);margin-top:2rem;padding:1.4rem 0 2.4rem;font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between}
+footer.bottom nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+footer.bottom a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Last Place Wheel home"><img src="apple-touch-icon.png" alt="" width="34" height="34"><b>Last Place <span>Wheel</span></b></a>
+    <nav class="nav" aria-label="Main"><a class="hide-m" href="ideas/">Ideas</a><a class="hide-m" href="pricing/">Pricing</a></nav>
+    <button class="icon-btn" id="soundBtn" aria-pressed="false" aria-label="Sound effects" title="Sound effects">🔇</button>
+    <button class="pass-btn" id="passBtn" type="button">League Pass</button>
+  </header>
+
+  <section class="hero">
+    <h1>Fantasy Football <em>Punishment</em> Wheel</h1>
+    <p>Spin to decide what last place has to do. Fair spin, no sign-up, and a reveal your league won't forget.</p>
+  </section>
+
+  <main class="grid">
+    <section class="stage" aria-label="Punishment wheel">
+      <div class="league-banner" id="leagueBanner"></div>
+      <div class="wheel-box">
+        <svg class="pointer" id="pointer" viewBox="0 0 44 52" aria-hidden="true"><path d="M4 4h36L22 48z" fill="#f4f4ef" stroke="#0e0f12" stroke-width="4" stroke-linejoin="round"/><circle cx="22" cy="14" r="4" fill="#ff3b2f"/></svg>
+        <canvas id="wheel" role="button" tabindex="0" aria-label="Punishment wheel. Press to spin."></canvas>
+      </div>
+      <div class="spin-row">
+        <button class="btn-spin" id="spinBtn" type="button">Spin</button>
+        <button class="btn hot" id="cmBtn" type="button">📺 Commissioner Mode <span class="lock">🔒</span></button>
+      </div>
+      <div class="loser-row">
+        <label for="loserName">Last place:</label>
+        <input class="field" id="loserName" maxlength="40" placeholder="Loser's name (optional)" autocomplete="off">
+      </div>
+      <div class="result" id="result" aria-live="polite">
+        <div class="kicker">The wheel has spoken</div>
+        <h2 id="resTitle"></h2>
+        <p id="resDesc"></p>
+        <div class="by" id="resBy"></div>
+        <div class="acts">
+          <button class="btn" id="shareBtn" type="button">📤 Share result</button>
+          <button class="btn" id="certBtn" type="button">📜 Certificate of Shame <span class="lock">🔒</span></button>
+          <button class="btn" id="cardBtn" type="button">🖼️ Group-chat card <span class="lock">🔒</span></button>
+        </div>
+      </div>
+      <div class="history" id="history" hidden><b>Spin history</b><ol id="historyList"></ol></div>
+    </section>
+
+    <aside class="panel" aria-label="Wheel settings">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="t-wheel" aria-controls="p-wheel" aria-selected="true">Wheel</button>
+        <button role="tab" id="t-lib" aria-controls="p-lib" aria-selected="false">Library</button>
+        <button role="tab" id="t-draft" aria-controls="p-draft" aria-selected="false">Draft</button>
+        <button role="tab" id="t-brand" aria-controls="p-brand" aria-selected="false">Brand</button>
+      </div>
+
+      <div class="tabpane on" id="p-wheel" role="tabpanel" aria-labelledby="t-wheel">
+        <form class="row" id="addForm">
+          <input class="field" id="newEntry" maxlength="80" placeholder="Add your own punishment…" aria-label="New punishment">
+          <button class="add-btn" type="submit">Add</button>
+        </form>
+        <ul class="entries" id="entries"></ul>
+        <div class="small-acts">
+          <button class="btn" type="button" id="pasteBtn">Paste a list</button>
+          <button class="btn" type="button" id="classicBtn">Reset to classics</button>
+          <button class="btn" type="button" id="clearBtn">Clear all</button>
+          <button class="btn" type="button" id="shareWheelBtn">🔗 Share this wheel</button>
+        </div>
+        <div id="pasteBox" hidden style="margin-top:.6rem">
+          <textarea class="field" id="pasteText" placeholder="One punishment per line"></textarea>
+          <div class="row" style="margin-top:.4rem"><button class="add-btn" type="button" id="pasteAdd" style="padding:.55rem 1rem">Add to wheel</button><button class="btn" type="button" id="pasteCancel">Cancel</button></div>
+        </div>
+        <label class="check"><input type="checkbox" id="removeAfter"> Remove a punishment after it's picked</label>
+        <p class="hint">Every slice has the same chance. Your wheel is saved on this device only.</p>
+      </div>
+
+      <div class="tabpane" id="p-lib" role="tabpanel" aria-labelledby="t-lib">
+        <div class="pane-title">Punishment Library</div>
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Severity">
+            <button class="chip t1" data-tier="1" aria-pressed="true">Mild</button>
+            <button class="chip t2" data-tier="2" aria-pressed="true">Medium</button>
+            <button class="chip t3" data-tier="3" aria-pressed="true">Savage</button>
+          </div>
+          <input type="search" class="full" id="fSearch" placeholder="Search ideas…" aria-label="Search punishments">
+          <select id="fCat" aria-label="Category"><option value="">All categories</option></select>
+          <select id="fCost" aria-label="Cost"><option value="">Any cost</option><option value="0">Free</option><option value="1">Under $25</option><option value="2">$25+</option></select>
+          <select id="fEffort" aria-label="Effort"><option value="">Any effort</option><option value="1">Low effort</option><option value="2">Medium effort</option><option value="3">High effort</option></select>
+          <select id="fWhere" aria-label="Public or private"><option value="">Public or private</option><option value="1">Public</option><option value="0">Private (league only)</option></select>
+          <label class="check full" style="margin-top:.1rem"><input type="checkbox" id="fRemote"> Can be done remotely (long-distance leagues)</label>
+        </div>
+        <div class="lib-meta"><span id="libCount"></span><button class="btn" type="button" id="libBuild" style="font-size:.78rem;padding:.35rem .6rem">🎲 Build a 12-slice wheel from these <span class="lock">🔒</span></button></div>
+        <ul class="lib-list" id="libList"></ul>
+      </div>
+
+      <div class="tabpane" id="p-draft" role="tabpanel" aria-labelledby="t-draft">
+        <div class="pane-title">Punishment Draft</div>
+        <p class="hint" style="margin-top:0;font-size:.88rem">Every manager secretly adds one punishment on this device, passing the phone around. The wheel is built from your league's own ideas, so nobody can complain about the options.</p>
+        <label class="check"><input type="checkbox" id="dSecret" checked> Keep suggestions secret until they're spun</label>
+        <label class="check"><input type="checkbox" id="dCredit" checked> Reveal who suggested the winning punishment</label>
+        <div class="btns"><button class="cta" type="button" id="draftStart">Start the draft <span class="lock">🔒</span></button></div>
+      </div>
+
+      <div class="tabpane" id="p-brand" role="tabpanel" aria-labelledby="t-brand">
+        <div class="pane-title">League Branding</div>
+        <p class="hint" style="margin-top:0;font-size:.88rem">Put your league's name and colors on the wheel, the big-screen reveal, the certificate and result cards.</p>
+        <label class="lbl" for="leagueName">League name</label>
+        <input class="field" id="leagueName" maxlength="36" placeholder="e.g. The Sunday Scaries League">
+        <label class="lbl">Wheel colors</label>
+        <div class="palettes" id="palettes"></div>
+        <div class="colors"><span>Custom:</span><input type="color" id="c1" value="#c6ff00" aria-label="Primary color"><input type="color" id="c2" value="#ff3b2f" aria-label="Secondary color"><input type="color" id="c3" value="#f4f4ef" aria-label="Third color"><button class="btn" type="button" id="useCustom" style="font-size:.78rem;padding:.35rem .6rem">Use custom</button></div>
+        <label class="lbl" for="seasonYear">Season</label>
+        <input class="field" id="seasonYear" maxlength="12" style="max-width:140px">
+        <p class="hint" id="brandLockNote">🔒 Branding is part of League Pass. Try it out, then unlock to apply it.</p>
+      </div>
+    </aside>
+  </main>
+
+  <article class="content" id="about">
+    <h2>How the fantasy football punishment wheel works</h2>
+    <p>Every league has the same end-of-season argument: what should last place actually have to do? The punishment wheel settles it. Agree on the options, spin, and the wheel decides. No more "that's not fair, I didn't vote for that."</p>
+    <ol>
+      <li><b>Load the wheel.</b> Start with 12 classic last-place punishments, type your own, or paste a list from the group chat.</li>
+      <li><b>Enter the loser's name</b> so the result reads like a verdict.</li>
+      <li><b>Spin.</b> Each slice has exactly the same odds. The result is picked at random the moment you spin, and the wheel simply lands on it.</li>
+      <li><b>Share the verdict</b> in the league chat. With League Pass you also get a Certificate of Shame and a result card image.</li>
+    </ol>
+
+    <h2>Fantasy football punishment ideas</h2>
+    <p>Need inspiration? Here's a taste of the 150+ ideas in the League Pass library, sorted from "they'll laugh it off" to "they'll talk about it for years." See <a href="ideas/">the full list of fantasy football punishment ideas</a> for more.</p>
+    <div class="idea-tiers">
+      <div><h3><span class="tier t1">Mild</span></h3><ul><li>League-picked profile pic for a week</li><li>Power ballad at karaoke night</li><li>Love poem to the champion</li><li>Kids' menu at the league dinner</li></ul></div>
+      <div><h3><span class="tier t2">Medium</span></h3><ul><li>Draft in a costume the league picks</li><li>Pick last in round one next year</li><li>Costume 5K</li><li>League butler on draft night</li></ul></div>
+      <div><h3><span class="tier t3">Savage</span></h3><ul><li>Two-hour sign-spinner shift</li><li>12 hours at a waffle diner</li><li>A timed practice college entrance exam</li><li>Kicker in round one</li></ul></div>
+    </div>
+
+    <h2>How to run the last-place reveal</h2>
+    <p>The punishment lands harder with an audience. Save the spin for your league's end-of-season dinner, the next draft or a video call. Connect a laptop to the TV, type the loser's name and start <b>Commissioner Mode</b>: the wheel goes full screen with a drumroll and a long, crawling slow-down before the verdict slams onto the screen. Let the loser press the button themselves, because it's funnier that way and nobody can claim the commissioner fixed it.</p>
+    <p>Long-distance league? Share your screen on a video call, and filter the library to punishments that can be done remotely. Running a punishment draft? Have each manager add their idea on one phone before the reveal, with suggestions hidden until they're spun.</p>
+
+    <h2>League rule template: last-place punishment</h2>
+    <p>Put it in your league constitution <i>before</i> the season starts, when everyone still thinks they won't finish last. Copy, paste and edit:</p>
+    <div class="template" id="ruleTemplate">LAST-PLACE PUNISHMENT RULE
+1. The manager who finishes last in the regular season standings is the Last-Place Manager.
+2. Before week 1, every manager submits one punishment idea. The commissioner vetoes anything unsafe, illegal, too expensive or genuinely humiliating.
+3. The punishment is chosen by a single spin of the punishment wheel, done live at the season-end gathering or on a video call.
+4. The Last-Place Manager has 30 days to complete the punishment and must provide photo or video proof.
+5. Failure to complete it means paying next season's league fee for the champion.</div>
+    <p><button class="btn" type="button" id="copyRules">📋 Copy the rules</button></p>
+
+    <div class="safe" id="safety"><b>Keep it fun and safe.</b> A good punishment is funny for everyone, including the loser. Agree on the rules before the season, skip anything dangerous, illegal or that costs more than people can afford, keep alcohol and anything risky out of it, and give everyone a veto on things they're truly uncomfortable with. The goal is a story your league tells for years, not a grudge.</div>
+
+    <h2>Frequently asked questions</h2>
+    <details><summary>What is a fantasy football punishment wheel?</summary><p>It's a spinner wheel loaded with last-place punishments. Instead of arguing about what the loser has to do, your league agrees on the options, spins the wheel and lets fate decide. You can use the 12 classic punishments, type your own, or build the wheel from your league's suggestions.</p></details>
+    <details><summary>Is the spin really random?</summary><p>Yes. Every slice has exactly the same chance. The result is picked with your browser's cryptographic random number generator the moment you spin, and the animation simply lands on it. Nobody, including us, can rig it.</p></details>
+    <details><summary>Is the punishment wheel free?</summary><p>Yes. Spinning the 12 classic punishments or your own list, unlimited spins and sharing the result are free with no sign-up. <a href="pricing/">League Pass</a> is a one-time $4.99 USD purchase that unlocks the 150+ punishment library, league branding, commissioner mode, the Certificate of Shame, result cards and the punishment draft.</p></details>
+    <details><summary>How do I do the reveal on a TV?</summary><p>Open the site on a laptop connected to the TV (or cast your screen), enter the loser's name and start Commissioner Mode. It goes full screen with a drumroll and a long, dramatic slow-down before the punishment is revealed.</p></details>
+    <details><summary>What are good fantasy football punishments that aren't too much?</summary><p>Mild classics include a league-picked profile picture for a week, a power ballad at karaoke, a love poem to the champion, wearing a rival jersey for a day, or taking the last pick of round one at next year's draft. The best punishments are funny, short-lived and something everyone agreed to before the season.</p></details>
+    <details><summary>Do we need accounts?</summary><p>No. Everything runs in your browser and your wheel is saved on your own device. Nothing about your league is sent to a server.</p></details>
+    <details><summary>I bought League Pass on my phone. How do I use it on my laptop?</summary><p>Open any locked feature on the other device, choose "Already bought?" and enter the email you paid with. League Pass is yours for life on any device.</p></details>
+  </article>
+
+  <footer class="bottom">
+    <nav aria-label="Footer"><a href="ideas/">Punishment ideas</a><a href="pricing/">Pricing</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:riggedwheel@yahoo.com">Contact</a></nav>
+    <span>© 2026 Last Place Wheel · Not affiliated with any sports league or fantasy platform.</span>
+  </footer>
+</div>
+
+<!-- unlock modal -->
+<div class="modal" id="unlockModal" aria-hidden="true">
+  <div class="sheet ua" role="dialog" aria-modal="true" aria-labelledby="uaTitle">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <div class="badge" aria-hidden="true">🏆</div>
+    <h2 id="uaTitle">Unlock League Pass</h2>
+    <p class="sub" id="uaSub">Everything you need for an unforgettable last-place reveal.</p>
+    <ul class="perks">
+      <li>150+ punishments: Mild, Medium &amp; Savage, with filters</li>
+      <li>Commissioner Mode big-screen reveal with drumroll</li>
+      <li>Certificate of Shame &amp; group-chat result cards</li>
+      <li>Punishment draft + your league's name and colors</li>
+    </ul>
+    <button class="cta" type="button" id="buyBtn">Get League Pass · $4.99 once</button>
+    <p class="note">One-time payment, yours for life · Secure checkout by Stripe · <a href="pricing/" style="color:inherit">Compare plans</a></p>
+    <div class="divider">Already bought?</div>
+    <form class="ua-form" id="uaForm">
+      <input id="uaEmail" type="email" required autocomplete="email" placeholder="Email you paid with" aria-label="Email you paid with">
+      <button id="uaSubmit" type="submit">Unlock</button>
+    </form>
+    <div class="err" id="uaErr" role="alert"></div>
+    <p class="foot">Trouble unlocking? <a href="mailto:riggedwheel@yahoo.com">riggedwheel@yahoo.com</a></p>
+  </div>
+</div>
+
+<!-- draft modal -->
+<div class="modal" id="draftModal" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="draftH">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <div class="draft-step on" id="dsEntry">
+      <div class="kicker" id="dsCount">Manager #1</div>
+      <h2 id="draftH">Add your punishment</h2>
+      <p class="hint" style="font-size:.85rem">Nobody else should see this screen. Your idea stays hidden until it's spun.</p>
+      <label class="lbl" for="dName">Your name</label>
+      <input class="field" id="dName" maxlength="30" autocomplete="off">
+      <label class="lbl" for="dIdea">Your punishment idea</label>
+      <textarea class="field" id="dIdea" maxlength="80" style="min-height:80px" placeholder="Something funny, safe and doable"></textarea>
+      <button class="btn" type="button" id="dInspire" style="margin-top:.4rem;font-size:.8rem;padding:.35rem .6rem">🎲 Inspire me</button>
+      <div class="err" id="dErr"></div>
+      <div class="btns"><button class="cta" type="button" id="dLock">Lock it in &amp; pass the phone</button></div>
+    </div>
+    <div class="draft-step pass-screen" id="dsPass">
+      <div class="big" aria-hidden="true">📱➡️</div>
+      <h2>Pass the phone</h2>
+      <p class="hint" id="dsLocked" style="font-size:.95rem"></p>
+      <div class="btns" style="justify-content:center"><button class="cta" type="button" id="dNext">I'm the next manager</button></div>
+      <div class="btns" style="justify-content:center"><button class="btn" type="button" id="dBuild">Everyone's in · build the wheel</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- certificate modal -->
+<div class="modal" id="certModal" aria-hidden="true">
+  <div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="certH">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <h2 class="pane-title" id="certH">Certificate of Shame</h2>
+    <div class="cert-grid">
+      <div>
+        <label class="lbl" for="cLoser">Last-place manager</label><input class="field" id="cLoser" maxlength="40">
+        <label class="lbl" for="cLeague">League</label><input class="field" id="cLeague" maxlength="36">
+        <label class="lbl" for="cSeason">Season</label><input class="field" id="cSeason" maxlength="12">
+        <label class="lbl" for="cPun">Sentence</label><select class="field" id="cPun"></select>
+        <label class="lbl" for="cComm">Commissioner (signature)</label><input class="field" id="cComm" maxlength="30">
+      </div>
+      <div><canvas id="certCanvas" class="preview" width="2000" height="1414" aria-label="Certificate preview"></canvas>
+        <div class="btns"><button class="cta" type="button" id="certDl" style="width:auto;padding:.7rem 1.1rem">⬇️ Download PNG</button><button class="btn" type="button" id="certPrint">🖨️ Print</button><button class="btn" type="button" id="certShare">📤 Share</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- result card modal -->
+<div class="modal" id="cardModal" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cardH" style="max-width:480px">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <h2 class="pane-title" id="cardH">Group-chat card</h2>
+    <canvas id="cardCanvas" class="preview" width="1080" height="1350" aria-label="Result card preview"></canvas>
+    <div class="btns"><button class="cta" type="button" id="cardShare" style="width:auto;padding:.7rem 1.1rem">📤 Share image</button><button class="btn" type="button" id="cardDl">⬇️ Download</button></div>
+  </div>
+</div>
+
+<!-- commissioner mode -->
+<div class="cm" id="cm" role="dialog" aria-modal="true" aria-label="Commissioner Mode">
+  <div class="cm-top"><button class="icon-btn" type="button" id="cmSound" aria-pressed="true" aria-label="Sound">🔊</button><button class="btn" type="button" id="cmExit">Exit ✕</button></div>
+  <div class="cm-head">
+    <div class="cm-league" id="cmLeague">Fantasy League</div>
+    <h2>Last Place Punishment</h2>
+    <div class="cm-loser" id="cmLoser"></div>
+  </div>
+  <div class="cm-wheel">
+    <svg class="pointer" id="cmPointer" viewBox="0 0 44 52" aria-hidden="true"><path d="M4 4h36L22 48z" fill="#f4f4ef" stroke="#0e0f12" stroke-width="4" stroke-linejoin="round"/><circle cx="22" cy="14" r="4" fill="#ff3b2f"/></svg>
+    <canvas id="cmCanvas"></canvas>
+  </div>
+  <button class="btn-spin cm-go" type="button" id="cmGo">Begin the reveal</button>
+  <div class="cm-reveal" id="cmReveal" aria-live="assertive">
+    <div class="kicker">The wheel has spoken</div>
+    <div class="cm-loser" id="cmRevLoser"></div>
+    <h3 id="cmRevTitle"></h3>
+    <p id="cmRevDesc"></p>
+    <p class="by" id="cmRevBy" style="font-size:1rem;color:var(--muted);margin-top:.4rem"></p>
+    <div class="acts"><button class="btn" type="button" id="cmAgain">↻ Spin again</button><button class="btn" type="button" id="cmCert">📜 Certificate</button><button class="btn" type="button" id="cmCard">🖼️ Result card</button><button class="btn" type="button" id="cmClose">Back to wheel</button></div>
+  </div>
+</div>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div id="printArea"><img id="printImg" alt="Certificate of Shame"></div>
+<div id="toast" role="status"><span id="toastMsg"></span><button type="button" id="toastBtn" hidden></button></div>
+
+<script>
+// ===== CONFIG (see SPEC.md) =====
+const SITE = 'punish';
+const API = 'https://wheel-access.riggewheel.workers.dev';
+const LINKS = { lifetime: 'https://buy.stripe.com/cNi5kD5QEagl4Kv8Wa7IY0e' };   // League Pass, $4.99 one-time
+
+// ===== paywall-client (from /sites/_platform/paywall-client.js, model A subset) =====
+function isMockPay(){ try { return new URLSearchParams(location.search).get('mockpay') === '1'; } catch (e) { return false; } }
+async function _paywallPost(path, payload){
+  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 12000);
+  try {
+    const r = await fetch(API + path, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(Object.assign({ site: SITE }, payload)), signal: ctrl.signal });
+    if (r.status >= 500) throw new Error('server_' + r.status);
+    return await r.json();
+  } finally { clearTimeout(t); }
+}
+async function verifyAccess(q){
+  if (isMockPay()) return { active: true, email: (q && q.email) || 'mock@example.com' };
+  const res = await _paywallPost('/verify', q);
+  return { active: res.active === true, email: res.email || null };
+}
+
+// ===== DATA =====
+const LIB_RAW = `Rival Jersey Day|Wear a jersey the league picks, from a team you can't stand, for one full day, including work or school.|W|1|1|1|1|1
+Draft in Costume|Show up to next season's draft in a costume the league votes on. No breaking character.|W|2|1|2|1|0
+Shame Shirt Week|Wear a custom "I Finished Last" T-shirt designed by the champion every day for a week. Washing allowed (encouraged).|W|2|1|1|1|1
+Tutu Errands|Run three everyday errands wearing a tutu over your normal clothes.|W|2|1|1|1|1
+Formalwear Grocery Run|Do your weekly grocery shop in a full suit, gown or old prom outfit.|W|1|0|1|1|1
+Loser's Sash|Wear a "Last Place" pageant sash to the next league gathering and in every photo.|W|1|1|1|1|0
+Mismatched Shoes Day|Wear two completely different shoes all day and refuse to explain why.|W|1|0|1|1|1
+Champion's Face Tee|Wear a shirt printed with the champion's face to one public outing of their choosing.|W|2|1|1|1|1
+Holiday Sweater in July|Wear an ugly holiday sweater for a full day in the warmest month of the year. Stay hydrated.|W|2|0|1|1|1
+Banana Suit Coffee Run|Wear a banana (or any fruit) costume to a coffee shop and order like nothing is unusual.|W|2|1|1|1|1
+Headgear of Shame|Wear a giant foam hat or novelty helmet chosen by the league at the next watch party.|W|1|1|1|1|0
+Name Tag Week|Wear a name tag that says "Hello, I'm the Worst Manager" whenever you're out in public for 7 days.|W|2|0|1|1|1
+80s Workout Gear|Go to the gym in full 80s aerobics gear: headband, leg warmers, the works.|W|2|1|1|1|1
+Thrift-Store Prom Look|Wear a thrift-store prom outfit to the league's next dinner and accept all compliments graciously.|W|2|1|2|1|0
+Costume Commute|Wear a costume of the league's choosing on your commute for one full day.|W|3|1|2|1|1
+Full-Day Mascot|Spend a whole Saturday out and about in a full-body animal or mascot costume.|W|3|2|2|1|1
+Rival Fan Week|Wear rival team gear every single day for a week and post a daily photo as proof.|W|3|1|2|1|1
+Sidewalk Sign Hour|Hold a sign reading "I Finished Last in My Fantasy League" on a busy sidewalk for one hour.|P|2|0|1|1|1
+Sign-Spinner Shift|Spin a "Honk If I'm Bad at Fantasy" sign on a busy corner for two hours. Stay on the sidewalk, never in the road.|P|3|0|2|1|1
+Lemonade Stand of Shame|Run a lemonade stand with a sign explaining exactly why you're there. Proceeds go to charity.|P|2|1|2|1|1
+Restaurant Toast|At a busy restaurant, stand up and give a loud, heartfelt toast to the league champion.|P|1|0|1|1|0
+Newspaper Ad of Shame|Buy a classified ad or digital billboard slot declaring yourself the league's last-place finisher.|P|3|2|2|1|1
+Yard Sign Month|Display a "Proud Home of the League's Last-Place Manager" yard sign for 30 days.|P|2|1|1|1|1
+Bumper Sticker Month|Put a "My Fantasy Team Is Worse Than Yours" bumper sticker on your car for 30 days.|P|2|1|1|1|1
+Window Marker Week|Let the league write a (clean) message on your car windows in window marker for a week.|P|2|1|1|1|1
+Street Advice Survey|Ask 10 strangers for fantasy football advice on camera and take their tips very seriously.|P|2|0|2|1|1
+Pep Rally of One|Stage a one-person pep rally for the champion in a public park. Pom-poms required.|P|2|1|1|1|1
+Last-Place Introductions|Introduce yourself as "the league's last-place finisher" in every meeting or class for a week.|P|2|0|1|1|1
+Carry the Loser Trophy|Carry the league's last-place trophy everywhere you go for a weekend and post photo proof.|P|2|1|1|1|1
+Busk for the Champ|Busk in a public square for 30 minutes. Every tip goes to the champion or a charity they pick.|P|3|0|2|1|1
+Public Flash Dance|Perform a choreographed dance in a public place while a league-mate films the whole thing.|P|3|0|3|1|1
+Bake Sale for the Champ|Hold a bake sale. The proceeds pay for the champion's name on the trophy.|P|2|1|3|1|1
+Walk of Fame Lap|Walk a lap of the block with a league-chosen marching song blasting from a speaker.|P|2|0|1|1|1
+Power Ballad Karaoke|Sing a power ballad picked by the league at karaoke night. Full commitment, key changes included.|S|1|0|1|1|0
+Champion Love Poem|Write a heartfelt love poem to the league champion and read it aloud to the group.|S|1|0|1|0|1
+Interpretive Dance|Perform a two-minute interpretive dance titled "My Season" and send the video to the group.|S|1|0|1|0|1
+Lip-Sync Music Video|Film a lip-sync music video to a song the league picks and post it in the group chat.|S|2|0|2|0|1
+Roast Yourself Set|Deliver a five-minute stand-up set roasting your own season at the next gathering.|S|2|0|2|0|1
+Open Mic Night|Perform at a real open mic night (song, poem or comedy) all about your fantasy season.|S|3|0|2|1|0
+Champion's Theme Song|Write and record an original theme song for the champion's team.|S|2|0|2|0|1
+Slam Poetry Recap|Perform a slam poem recapping every single loss of your season, week by week.|S|1|0|1|0|1
+Lineup Monologue|Recite a dramatic, old-English-style monologue lamenting your worst lineup decisions.|S|1|0|1|0|1
+Sports Radio Caller|Record a three-minute rant praising the champion in the style of an overexcited sports radio caller.|S|1|0|1|0|1
+Sock Puppet Recap|Recap the whole season with sock puppets, on video, with voices.|S|2|0|2|0|1
+Cheer Routine|Learn and perform a full cheerleading routine in honor of the champion's team.|S|2|0|2|0|1
+Birthday Serenade|Sing to the champion on their birthday, in public, wherever they happen to be.|S|1|0|1|1|0
+Mime Hour|Spend one hour of the next league get-together communicating only as a mime.|S|1|0|1|0|0
+Family Talent Show|Perform a "talent" of the league's choosing at your next family gathering.|S|3|0|2|1|0
+Recite the Champ Roster|Recite the champion's entire roster from memory in under 60 seconds. Mess up and start over.|S|1|0|1|0|1
+Profile Pic by Vote|Use a profile photo chosen by the league on your main social account for one week.|D|1|0|1|1|1
+Public Apology Post|Post a sincere public apology to your players for your managerial failures.|D|1|0|1|1|1
+GIF-Only Week|Communicate in the league chat only with GIFs for seven straight days.|D|1|0|1|0|1
+Champ Appreciation Week|Post a daily appreciation message for the champion on social media for a week.|D|2|0|1|1|1
+Status of Shame|Set your work chat status to "Last place in fantasy football" for a month.|D|1|0|1|1|1
+Ringtone Swap|Make your ringtone a song the league chooses for a month. Volume on.|D|1|0|1|1|1
+Email Signature Shame|Add "Last Place, [League Name]" to your personal email signature for a month.|D|1|0|1|1|1
+One-Star Self Review|Write a one-star "product review" of your own season and post it publicly.|D|1|0|1|1|1
+Daily Video Diary|Post a daily video for a week explaining one terrible roster move per day.|D|2|0|2|1|1
+League Writes Your Bio|Let the commissioner write your social media bio for a month (kept clean).|D|2|0|1|1|1
+Throwback Photo Dump|Post the most awkward old photos the league can find of you. You get two vetoes.|D|2|0|1|1|1
+Live Q&A of Shame|Go live for 30 minutes and answer the league's questions about your worst trades.|D|2|0|2|1|1
+Champion Lock Screen|Make the champion's face your phone lock screen for a month and show it on demand.|D|1|0|1|0|1
+Display Name Swap|Change your gaming or social display name to one the league picks for a month.|D|2|0|1|1|1
+Power Rankings Columnist|Write funny weekly power rankings for the whole league next season.|D|2|0|3|0|1
+Champion Hype Video|Edit a 60-second hype video celebrating the champion's title run.|D|2|0|2|0|1
+League Butler|Serve as the champion's butler at the next draft: snacks, refills and a towel over the arm.|V|2|0|2|0|0
+Draft Board Builder|Build and run the physical draft board for next season's draft.|V|1|1|2|0|0
+Champion Car Wash|Hand-wash and detail the champion's car while they supervise from a lawn chair.|V|2|0|2|0|0
+Lawn Duty|Mow the champion's lawn (or shovel their snow) every week for a month.|V|3|0|3|0|0
+Commissioner's Assistant|Handle all league admin next season: reminders, dues, schedules and disputes.|V|2|0|3|0|1
+Clean-Up Crew|Clean up after every league gathering for the entire next season.|V|2|0|2|0|0
+Designated Driver|Be the league's designated driver for draft night or the next watch party.|V|1|0|2|0|0
+Trophy Polisher|Polish the championship trophy and hand-deliver it to the champion.|V|1|0|1|0|0
+Personal Chef|Cook a three-course dinner for the champion and serve it in a waiter's outfit.|V|3|2|3|0|0
+Weekly Recap Newsletter|Write a weekly recap newsletter for the league all next season.|V|2|0|3|0|1
+Monday Coffee Runner|Bring the champion their exact coffee order every Monday for a month.|V|2|1|2|0|0
+Champion's Caddy|Caddy for the champion for a round of golf, or carry their gear for any hobby they choose.|V|2|0|2|1|0
+Chore Swap|Take over one of the champion's household chores of their choice for a week.|V|2|0|2|0|0
+Moving Day Muscle|Help the next league member who moves house, start to finish, no complaints.|V|2|0|3|0|0
+Draft Snack Host|Provide all the snacks and non-alcoholic drinks for the next draft.|V|1|2|1|0|0
+League Tech Support|Be every league member's on-call tech support for a month.|V|1|0|1|0|1
+Waffle Diner Shift|Spend 12 hours at a 24-hour diner. Every waffle you eat takes an hour off. Pace yourself and stop if you feel unwell.|F|3|1|3|1|0
+Mild Hot Sauce Ladder|Taste a ladder of five hot sauces, mildest first, stopping whenever you want. The league scores your faces.|F|2|1|1|0|1
+Mystery Smoothie|Drink a food-safe, allergy-checked smoothie blended from five ingredients the league picks.|F|2|1|1|0|1
+Buy the Champ Dinner|Treat the champion to dinner at a restaurant of their choice, within a budget the league agrees on.|F|1|2|1|0|0
+Champion Cake|Bake a cake decorated with the champion's team name and present it at the next gathering.|F|1|1|2|0|0
+Kids' Menu Dinner|Order only from the kids' menu at the next league dinner. Use the crayons.|F|1|0|1|1|0
+Blindfold Taste Test|Do a blindfolded taste test of 10 snacks on video and try to name every one.|F|1|1|1|0|1
+Pickle Juice Toast|Raise a small glass of pickle juice to the champion and finish it.|F|1|0|1|0|1
+Lemon Wedge Challenge|Eat a lemon wedge without making a face. Flinch and try again (three tries max).|F|1|0|1|0|1
+Champion's Menu Day|Let the champion choose everything you eat for one day. Normal portions, allergies respected.|F|2|0|1|0|1
+Cereal Dinner Party|Host the league for a formal sit-down dinner served entirely as breakfast cereal.|F|1|1|1|0|0
+Gas Station Gourmet|Serve the league a "fine dining" meal made only from gas station food, with a printed menu.|F|2|1|2|0|0
+Weird Pizza Slice|Eat a slice of pizza with toppings the league picks. Food-safe and allergy-checked only.|F|1|1|1|0|1
+Costume 5K|Run or walk a 5K in a costume the league picks, and post your finish-line photo.|X|2|1|2|1|1
+Burpee Tax|Do five burpees for every loss this season, spread across a week, filmed for the group.|X|2|0|2|0|1
+Beginner Dance Class|Take a beginner ballet, salsa or line-dancing class and post a clip of your best move.|X|2|1|2|1|1
+Champion Jersey Yoga|Attend a yoga class wearing the champion's favorite jersey.|X|1|1|1|1|1
+10K Steps Fortnight|Hit 10,000 steps every day for two weeks and post the screenshots.|X|2|0|2|0|1
+Trophy Lunges|Do 50 lunges in public while holding the last-place trophy over your head.|X|2|0|2|1|1
+Charity Plunge|Join an organized charity cold-water plunge event (with lifeguards) and donate to the cause.|X|3|1|2|1|1
+Jump Rope Penance|Complete 500 jump rope skips on video, in as many sets as you need.|X|1|0|1|0|1
+Stair Climb|Climb 50 flights of stairs in one day. A stair machine counts.|X|2|0|2|0|1
+Mud Run|Sign up for and finish an obstacle mud run before next season's draft.|X|3|2|3|1|1
+Training Montage|Film a cheesy 80s-style training montage of yourself preparing for next season.|X|1|0|2|0|1
+Granny-Style Bowling|Bowl a full game in public using only two-handed granny-style throws.|X|1|1|1|1|0
+Rec League Rookie|Join an adult rec league team (any sport) for a full season as the new rookie.|X|3|2|3|1|1
+Take a Practice Exam|Sit a full-length, timed practice college entrance exam and share your score with the league.|B|3|0|3|0|1
+Book Report|Read a book the league picks and deliver a five-minute oral book report.|B|2|0|3|0|1
+Spelling Bee|Spell 20 league-chosen words out loud. Every miss earns an extra push-up.|B|1|0|1|0|1
+Last-Place Essay|Write a 1,000-word essay titled "Why I Am Bad at Fantasy Football" and read it aloud.|B|1|0|2|0|1
+Champion's Score Recital|Memorize the champion's weekly scores and recite them on demand all offseason.|B|1|0|1|0|1
+Kazoo Recital|Learn a song on kazoo or recorder and perform it for the league.|B|2|1|2|0|1
+Slideshow Defense|Present a 10-slide presentation defending your single worst trade of the season.|B|1|0|1|0|1
+Rules Pop Quiz|Take a 25-question football rules quiz written by the league. Fail it and retake it.|B|1|0|1|0|1
+Handwritten Thank-Yous|Handwrite a personal thank-you letter to every league member for "letting you participate".|B|1|0|2|0|1
+Free Online Course|Complete a free online statistics course and share the certificate with the league.|B|2|0|3|0|1
+30-Day Crossword|Solve a daily crossword for 30 days and post proof every day.|B|2|0|2|0|1
+Language Streak|Keep a 30-day language-learning streak in a language the league picks.|B|2|0|2|0|1
+Calligraphy Certificate|Hand-letter the champion's name on a fancy certificate in your best calligraphy.|B|1|1|1|0|1
+Defend Your Worst Player|Argue for five minutes that your worst player was secretly your MVP.|B|1|0|1|0|1
+Season Documentary|Make a five-minute documentary about the champion's road to the title, narration included.|B|3|0|3|0|1
+Pick Last Next Draft|Take the final pick of round one in next season's draft.|R|2|0|1|0|1
+Draft Party Host|Host next year's draft at your place, food included.|R|2|2|3|0|0
+Draft Announcer|Announce every pick at the next draft in a dramatic announcer voice.|R|1|0|2|0|1
+Kicker in Round One|Draft a kicker with your first-round pick next season. The league will remember.|R|3|0|1|0|1
+Blind Draft Rounds|Your first three picks are made blind: a league-mate picks a number from the top 50 for you.|R|2|0|1|0|1
+Pajama Draft|Attend the draft in full pajamas and slippers, teddy bear optional but recommended.|R|1|1|1|0|0
+Draft Day Program|Design and print a souvenir program for next season's draft, player bios included.|R|1|1|2|0|0
+League Names Your Team|The league chooses your team name and avatar for all of next season.|R|2|0|1|0|1
+No Trades Until Week 4|You can't make a single trade until week four of next season.|R|2|0|1|0|1
+Draft Day Speech|Deliver a two-minute motivational speech before the draft begins.|R|1|0|1|0|1
+Mock Draft Homework|Complete 10 mock drafts and present your findings to the league.|R|1|0|2|0|1
+Dunce Cap Draft|Wear a dunce cap for the entire draft.|R|1|1|1|0|0
+League Trading Cards|Make custom trading cards of every league member for draft night.|R|2|1|3|0|0
+Draft Recap Rap|Perform a rap about your first five picks right after the draft.|R|1|0|1|0|1
+Pay the Champ's Dues|Pay the champion's league entry fee for next season.|M|2|2|1|0|1
+Engrave the Trophy|Pay for the champion's name to be engraved on the league trophy.|M|1|1|1|0|1
+Charity Donation|Donate to a charity of the champion's choosing.|M|1|1|1|0|1
+Gift a Jersey|Buy the champion a jersey of their choice.|M|2|2|1|0|1
+Appetizer Round|Buy the league a round of appetizers at the next gathering.|M|1|2|1|0|0
+Next Year's Loser Trophy|Buy and personalize the last-place trophy for next year's loser.|M|1|1|1|0|1
+Champion's Banner|Buy a custom championship banner for the champion to hang at home.|M|2|2|1|0|1
+Workplace Pizza|Send pizza to the champion's workplace with a note announcing their title.|M|1|2|1|1|1
+Champion Portrait|Commission a gloriously over-the-top painted portrait of the champion.|M|3|2|2|0|1
+Custom Bobblehead|Order a custom bobblehead of the champion for their desk.|M|2|2|1|0|1
+Apology Candy-Grams|Send every league member a candy-gram with a handwritten apology note.|M|1|1|1|0|1
+Complaint Tax|Pay $1 into next season's pot every time you blame luck for a loss.|M|2|1|1|0|1
+Champion Mug Month|Drink from a mug printed with the champion's face at work for a month.|M|1|1|1|1|1
+Champion Snack Box|Mail the champion a box of their favorite snacks with a congratulations card.|M|1|1|1|0|1
+Haircut by Vote|The league picks your next haircut from three styles you've pre-approved. It grows back.|W|3|1|1|1|1
+Draw-On Mustache Week|Wear a drawn-on mustache (league picks the style) every day for a week.|W|2|0|1|1|1
+Sumo Suit Errands|Run your weekend errands in an inflatable sumo suit.|W|3|2|2|1|1
+Season-Long Shame Hat|Wear the league's official shame hat at every league event next season.|W|3|1|1|1|0
+Box Score Poster|Hang a framed poster of your worst weekly box score in your living room for a year.|P|2|1|1|0|0
+Trophy Glamour Shoot|Do a glamour photo shoot with the last-place trophy and frame the best shot.|P|3|2|2|0|1
+Champion's Assistant Day|Be the champion's personal assistant for one full day of reasonable errands.|V|3|0|3|0|0
+Congrats-Only Chat|For two weeks you may only reply "Congrats, Champ" in the league chat.|D|2|0|1|0|1`;
+const CATS = {W:'Wear It',P:'Public Spectacle',S:'Performance',D:'Digital Shame',V:'Service',F:'Food',X:'Fitness',B:'Brain Pain',R:'Draft Day',M:'Money & Gifts'};
+const TIERS = ['','Mild','Medium','Savage'];
+const COSTS = ['Free','Under $25','$25+'];
+const EFFORTS = ['','Low effort','Medium effort','High effort'];
+const LIB = LIB_RAW.trim().split('\n').map((l,i) => { const a = l.split('|'); return { id:i, t:a[0], d:a[1], c:a[2], tier:+a[3], cost:+a[4], eff:+a[5], pub:+a[6], rem:+a[7] }; });
+const CLASSIC_TITLES = ['Sidewalk Sign Hour','Waffle Diner Shift','Draft in Costume','Profile Pic by Vote','Power Ballad Karaoke','Champion Love Poem','Take a Practice Exam','Costume 5K','League Butler','Pick Last Next Draft','Rival Jersey Day','Public Apology Post'];
+const classics = () => CLASSIC_TITLES.map(t => { const x = LIB.find(e => e.t === t); return { t: x.t, d: x.d }; });
+const PALETTES = {
+  stadium:['#c6ff00','#ff3b2f','#f4f4ef','#ff8a00','#2f6bff','#1b1e24'],
+  neon:['#ff2bd6','#20f0ff','#c6ff00','#7a2bff','#ffe600','#14151a'],
+  retro:['#e63946','#f1faee','#a8dadc','#457b9d','#1d3557','#ffb703'],
+  gridiron:['#2e7d32','#f4f4ef','#8d5524','#ffc107','#1b5e20','#d84315'],
+  royal:['#3d1a78','#ffd23f','#f4f4ef','#7b2cbf','#ff6b6b','#240046'],
+  ice:['#e0fbfc','#3a86ff','#8ecae6','#023047','#ffffff','#219ebc']
+};
+const BRAND_DEFAULT = { league:'', palette:'stadium', custom:null, season:String(new Date().getFullYear()) };
+const MAX_ENTRIES = 40;
+const ACCESS_KEY = SITE + '_access', STATE_KEY = SITE + '_state', BRAND_KEY = SITE + '_brand';
+const RECHECK_MS = 24*60*60*1000;
+const BASE = new URL('.', location.href);   // works at a GitHub Pages subfolder or a domain root
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// ===== STATE =====
+function load(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } }
+function store(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+let S = load(STATE_KEY) || {};
+if (!Array.isArray(S.entries) || !S.entries.length) S.entries = classics();
+S.history = Array.isArray(S.history) ? S.history : [];
+S.loser = S.loser || '';
+let brand = Object.assign({}, BRAND_DEFAULT, load(BRAND_KEY) || {});
+let brandPreview = null;            // unpaid users can preview branding without applying it
+let PAID = isMockPay() || !!load(ACCESS_KEY);
+let rotation = 0, spinning = false, lastResult = null, soundOn = false, cmSoundOn = true;
+const save = () => store(STATE_KEY, { entries:S.entries, history:S.history.slice(-20), loser:S.loser });
+
+// hash share link (#w=...) loads a wheel someone shared
+(function loadShared(){
+  const m = location.hash.match(/[#&]w=([A-Za-z0-9_-]+)/); if (!m) return;
+  try {
+    const b = m[1].replace(/-/g,'+').replace(/_/g,'/'); const bin = atob(b + '==='.slice((b.length+3)%4));
+    const arr = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))));
+    if (Array.isArray(arr) && arr.length >= 2) {
+      S.entries = arr.slice(0, MAX_ENTRIES).map(x => Array.isArray(x) ? { t:String(x[0]).slice(0,80), d:String(x[1]||'').slice(0,200) } : { t:String(x).slice(0,80), d:'' }).filter(e => e.t.trim());
+      save(); setTimeout(() => toast('Loaded a shared wheel with ' + S.entries.length + ' punishments.'), 400);
+    }
+  } catch(e) {}
+  history.replaceState(null, '', location.pathname + location.search);
+})();
+
+// ===== UTIL =====
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function randInt(n){ const a = new Uint32Array(1); const lim = Math.floor(0x100000000 / n) * n; do { crypto.getRandomValues(a); } while (a[0] >= lim); return a[0] % n; }
+function randFloat(){ const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] / 0x100000000; }
+function shuffle(arr){ const a = arr.slice(); for (let i=a.length-1;i>0;i--){ const j = randInt(i+1); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+let toastTimer;
+function toast(msg, action, fn, ms){
+  $('toastMsg').textContent = msg; const b = $('toastBtn');
+  if (action){ b.hidden = false; b.textContent = action; b.onclick = () => { hideToast(); fn(); }; } else b.hidden = true;
+  $('toast').classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, ms || (action ? 9000 : 4200));
+}
+function hideToast(){ $('toast').classList.remove('on'); }
+function activeBrand(){ return brandPreview || brand; }
+function palette(){ const b = activeBrand(); if (PAID || brandPreview){ if (b.palette === 'custom' && b.custom) return b.custom; return PALETTES[b.palette] || PALETTES.stadium; } return PALETTES.stadium; }
+function leagueName(){ return (PAID ? brand.league : '').trim(); }
+function lum(hex){ const n = parseInt(hex.slice(1),16); const c = [n>>16&255,n>>8&255,n&255].map(v => { v/=255; return v<=.03928? v/12.92 : Math.pow((v+.055)/1.055,2.4); }); return .2126*c[0]+.7152*c[1]+.0722*c[2]; }
+function textOn(hex){ return lum(hex) > .35 ? '#0e0f12' : '#ffffff'; }
+function sliceColors(n, pal){
+  const out = [];
+  for (let i=0;i<n;i++){ let c = pal[i % pal.length]; if (i === n-1 && n > 1 && c === out[0]) c = pal[(i+1) % pal.length] === out[i-1] ? pal[(i+2) % pal.length] : pal[(i+1) % pal.length]; out.push(c); }
+  return out;
+}
+function label(e, i){ return e.hidden ? 'Mystery #' + (i+1) : e.t; }
+
+// ===== WHEEL DRAWING =====
+function wrapLines(ctx, text, maxW){
+  const words = text.split(/\s+/); const lines = []; let line = '';
+  for (const w of words){ const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line){ lines.push(line); line = w; } else line = t; }
+  if (line) lines.push(line); return lines;
+}
+function drawWheel(ctx, size, entries, rot, opts){
+  opts = opts || {};
+  const n = entries.length, cx = size/2, cy = size/2, R = size/2 - size*0.012, r = R*0.93;
+  ctx.clearRect(0,0,size,size);
+  // rim
+  ctx.beginPath(); ctx.arc(cx,cy,R,0,Math.PI*2); ctx.fillStyle = '#0e0f12'; ctx.fill();
+  ctx.lineWidth = size*0.008; ctx.strokeStyle = '#f4f4ef'; ctx.stroke();
+  if (!n){ ctx.fillStyle = '#a9adb7'; ctx.font = `${size*0.05}px Anton, Impact, sans-serif`; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText('ADD PUNISHMENTS', cx, cy); return; }
+  const seg = Math.PI*2/n, cols = sliceColors(n, opts.palette || palette());
+  for (let i=0;i<n;i++){
+    const a0 = rot + i*seg;
+    ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,r,a0,a0+seg); ctx.closePath();
+    ctx.fillStyle = cols[i]; ctx.fill();
+    ctx.lineWidth = Math.max(1.5, size*0.005); ctx.strokeStyle = '#0e0f12'; ctx.stroke();
+  }
+  // lights on the rim
+  const dots = Math.max(16, Math.min(32, n*2));
+  for (let i=0;i<dots;i++){ const a = rot*0.0 + i*Math.PI*2/dots; ctx.beginPath(); ctx.arc(cx+Math.cos(a)*(R+r)/2, cy+Math.sin(a)*(R+r)/2, size*0.008, 0, Math.PI*2); ctx.fillStyle = i%2 ? '#f4f4ef' : '#c6ff00'; ctx.fill(); }
+  // labels
+  const inner = r*0.27, outer = r*0.93, maxW = outer - inner;
+  const arcH = 2*Math.sin(Math.min(seg,Math.PI)/2)*(inner+maxW*0.45);
+  for (let i=0;i<n;i++){
+    const a = rot + i*seg + seg/2, txt = label(entries[i], i).toUpperCase();
+    ctx.save(); ctx.translate(cx,cy); ctx.rotate(a);
+    ctx.fillStyle = textOn(cols[i]); ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    let fs = Math.min(size*0.052, arcH*0.62), lines, maxLines = n <= 10 ? 2 : 1;
+    const minFs = Math.max(8, size*0.022);
+    for (;;){
+      ctx.font = `${fs}px Anton, Impact, 'Arial Narrow', sans-serif`;
+      lines = wrapLines(ctx, txt, maxW);
+      const fits = lines.length <= maxLines && lines.every(l => ctx.measureText(l).width <= maxW) && lines.length*fs*1.02 <= arcH*0.92;
+      if (fits || fs <= minFs) break; fs -= 1;
+    }
+    if (lines.length > maxLines || lines.some(l => ctx.measureText(l).width > maxW)){
+      lines = lines.slice(0, maxLines); let last = lines[lines.length-1];
+      while (last.length > 1 && ctx.measureText(last + '…').width > maxW) last = last.slice(0,-1);
+      if (last !== lines[lines.length-1] || wrapLines(ctx, txt, maxW).length > maxLines) lines[lines.length-1] = last.replace(/\s+$/,'') + '…';
+    }
+    const lh = fs*1.02, y0 = -(lines.length-1)*lh/2;
+    lines.forEach((l,k) => ctx.fillText(l, outer, y0 + k*lh));
+    ctx.restore();
+  }
+  // hub
+  const hr = r*0.2;
+  ctx.beginPath(); ctx.arc(cx,cy,hr,0,Math.PI*2); ctx.fillStyle = '#0e0f12'; ctx.fill();
+  ctx.lineWidth = size*0.012; ctx.strokeStyle = '#f4f4ef'; ctx.stroke();
+  ctx.fillStyle = opts.hubColor || '#c6ff00'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const hub = opts.hub || 'SPIN';
+  ctx.font = `${hr*(hub.length > 4 ? 0.5 : 0.62)}px Anton, Impact, sans-serif`; ctx.fillText(hub, cx, cy + hr*0.03);
+}
+
+const wheel = $('wheel'), wctx = wheel.getContext('2d');
+function sizeCanvas(cv){ const dpr = Math.min(window.devicePixelRatio || 1, 2.5); const w = cv.clientWidth || 340; cv.width = Math.round(w*dpr); cv.height = Math.round(w*dpr); return cv.width; }
+let wSize = 0;
+function redraw(){ if (!wSize) wSize = sizeCanvas(wheel); drawWheel(wctx, wSize, S.entries, rotation, { hub: spinning ? '' : 'SPIN' }); }
+addEventListener('resize', () => { wSize = sizeCanvas(wheel); redraw(); if ($('cm').classList.contains('on')) { cmSize = sizeCanvas(cmCanvas); drawCm(); } });
+
+// ===== SOUND (WebAudio, generated) =====
+let AC = null;
+function ac(){ if (!AC){ try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch(e){ return null; } } if (AC.state === 'suspended') AC.resume(); return AC; }
+function noiseBuf(a, secs){ const b = a.createBuffer(1, a.sampleRate*secs, a.sampleRate); const d = b.getChannelData(0); for (let i=0;i<d.length;i++) d[i] = Math.random()*2-1; return b; }
+function tickSound(){ const a = ac(); if (!a) return; const o = a.createOscillator(), g = a.createGain(); o.type = 'square'; o.frequency.value = 1800; g.gain.setValueAtTime(0.05, a.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, a.currentTime + 0.035); o.connect(g).connect(a.destination); o.start(); o.stop(a.currentTime + 0.04); }
+let roll = null;
+function drumrollStart(){
+  const a = ac(); if (!a) return; const src = a.createBufferSource(); src.buffer = noiseBuf(a, 2); src.loop = true;
+  const bp = a.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1700; bp.Q.value = 0.7;
+  const amp = a.createGain(); amp.gain.value = 0;
+  const lfo = a.createOscillator(); lfo.type = 'square'; lfo.frequency.value = 17; const lg = a.createGain(); lg.gain.value = 0.5; lfo.connect(lg).connect(amp.gain);
+  const master = a.createGain(); master.gain.setValueAtTime(0.02, a.currentTime); master.gain.linearRampToValueAtTime(0.16, a.currentTime + 9);
+  src.connect(bp).connect(amp).connect(master).connect(a.destination); src.start(); lfo.start();
+  roll = { src, lfo, master };
+}
+function drumrollStop(){ if (!roll || !AC) return; const t = AC.currentTime; roll.master.gain.cancelScheduledValues(t); roll.master.gain.setValueAtTime(roll.master.gain.value, t); roll.master.gain.linearRampToValueAtTime(0, t + 0.05); roll.src.stop(t + 0.1); roll.lfo.stop(t + 0.1); roll = null; }
+function crash(){ const a = ac(); if (!a) return; const s = a.createBufferSource(); s.buffer = noiseBuf(a, 2); const hp = a.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 3500; const g = a.createGain(); g.gain.setValueAtTime(0.35, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 1.8); s.connect(hp).connect(g).connect(a.destination); s.start(); s.stop(a.currentTime + 2);
+  const k = a.createOscillator(), kg = a.createGain(); k.frequency.setValueAtTime(140, a.currentTime); k.frequency.exponentialRampToValueAtTime(40, a.currentTime + 0.25); kg.gain.setValueAtTime(0.6, a.currentTime); kg.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.35); k.connect(kg).connect(a.destination); k.start(); k.stop(a.currentTime + 0.4); }
+function sadTrombone(){ const a = ac(); if (!a) return; const notes = [[311,0,.45],[294,.5,.45],[277,1.0,.45],[262,1.5,1.3]]; const lp = a.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1300; lp.connect(a.destination);
+  notes.forEach(([f,st,du],i) => { const o = a.createOscillator(), g = a.createGain(), t = a.currentTime + st; o.type = 'sawtooth'; o.frequency.setValueAtTime(f, t); if (i === 3){ const v = a.createOscillator(), vg = a.createGain(); v.frequency.value = 6; vg.gain.value = 6; v.connect(vg).connect(o.frequency); v.start(t); v.stop(t+du); o.frequency.linearRampToValueAtTime(f*0.94, t+du); }
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.13, t + 0.05); g.gain.setValueAtTime(0.13, t + du - 0.12); g.gain.exponentialRampToValueAtTime(0.0001, t + du); o.connect(g).connect(lp); o.start(t); o.stop(t + du + 0.02); }); }
+function fanfare(){ const a = ac(); if (!a) return; [523,659,784].forEach((f,i) => { const o = a.createOscillator(), g = a.createGain(), t = a.currentTime + i*0.09; o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(0.12,t+0.02); g.gain.exponentialRampToValueAtTime(0.0001,t+0.35); o.connect(g).connect(a.destination); o.start(t); o.stop(t+0.4); }); }
+
+// ===== SPIN =====
+function pickWinner(n){ return randInt(n); }
+function spinTo(opts){
+  // opts: {canvasDraw(rot), get rot, set rot, duration, dramatic, onTick, onDone}
+  const n = S.entries.length, seg = Math.PI*2/n, idx = pickWinner(n);
+  // where inside the winning slice the pointer stops; dramatic spins stop near an edge for a nail-biter finish
+  let frac = opts.dramatic ? (randFloat() < .5 ? 0.04 + randFloat()*0.1 : 0.86 + randFloat()*0.1) : 0.15 + randFloat()*0.7;
+  const start = opts.getRot(), dur = reduceMotion ? 900 : opts.duration;
+  let target = -Math.PI/2 - (idx + frac)*seg;
+  const minTravel = Math.PI*2*(reduceMotion ? 1 : opts.dramatic ? 9 : 6);
+  while (target < start + minTravel) target += Math.PI*2;
+  const t0 = performance.now(), power = opts.dramatic ? 5 : 4;
+  let lastSlice = Math.floor(((-Math.PI/2 - start) % (Math.PI*2) + Math.PI*4) % (Math.PI*2) / seg);
+  function frame(now){
+    const t = Math.min((now - t0)/dur, 1), e = 1 - Math.pow(1 - t, power);
+    const rot = start + (target - start)*e; opts.setRot(rot);
+    const s = Math.floor((((-Math.PI/2 - rot) % (Math.PI*2)) + Math.PI*4) % (Math.PI*2) / seg);
+    if (s !== lastSlice){ lastSlice = s; opts.onTick && opts.onTick(); }
+    if (t < 1) requestAnimationFrame(frame); else { opts.setRot(target % (Math.PI*2)); opts.onDone(idx); }
+  }
+  requestAnimationFrame(frame);
+}
+function pointerTick(el){ el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); }
+
+function spin(){
+  if (spinning) return;
+  if (S.entries.length < 2){ toast('Add at least two punishments to spin.'); return; }
+  spinning = true; $('spinBtn').disabled = true; $('result').classList.remove('on');
+  if (soundOn) ac();
+  spinTo({ duration: 5200, getRot: () => rotation, setRot: r => { rotation = r; redraw(); },
+    onTick: () => { pointerTick($('pointer')); if (soundOn) tickSound(); },
+    onDone: idx => { spinning = false; $('spinBtn').disabled = false; landed(idx, false); redraw(); } });
+}
+function landed(idx, fromCm){
+  const e = S.entries[idx];
+  lastResult = { t: e.t, d: e.d || '', by: e.credit !== false ? (e.by || '') : '', loser: S.loser.trim(), at: Date.now() };
+  if (e.hidden) e.hidden = false;
+  S.history.push(e.t);
+  if ($('removeAfter').checked && S.entries.length > 2) S.entries.splice(idx, 1);
+  save(); renderEntries(); renderHistory(); showResult();
+  if (!fromCm && soundOn) fanfare();
+}
+function showResult(){
+  if (!lastResult) return;
+  $('resTitle').textContent = (lastResult.loser ? lastResult.loser + ': ' : '') + lastResult.t;
+  $('resDesc').textContent = lastResult.d; $('resDesc').hidden = !lastResult.d;
+  $('resBy').textContent = lastResult.by ? 'Suggested by ' + lastResult.by : '';
+  $('result').classList.add('on');
+}
+function renderHistory(){ const h = S.history.slice(-8); $('history').hidden = !h.length; $('historyList').innerHTML = h.map((t,i) => `<li>${esc(t)}</li>`).join(''); }
+
+wheel.addEventListener('click', spin);
+wheel.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); spin(); } });
+$('spinBtn').addEventListener('click', spin);
+
+// ===== ENTRIES =====
+function renderEntries(){
+  const cols = sliceColors(S.entries.length, palette());
+  $('entries').innerHTML = S.entries.map((e,i) => `<li><span class="sw" style="background:${cols[i]}"></span>${e.hidden
+    ? `<input value="Secret pick #${i+1}${e.by ? ' from ' + esc(e.by) : ''}" disabled aria-label="Secret punishment ${i+1}">`
+    : `<input value="${esc(e.t)}" data-i="${i}" maxlength="80" aria-label="Punishment ${i+1}">`}<button class="del" data-del="${i}" aria-label="Remove ${esc(e.hidden ? 'secret pick' : e.t)}">×</button></li>`).join('');
+  redraw();
+}
+$('entries').addEventListener('input', e => { const i = e.target.dataset.i; if (i === undefined) return; S.entries[i].t = e.target.value; if (S.entries[i].d && !S.entries[i]._k) S.entries[i]._k = 1; save(); redraw(); });
+$('entries').addEventListener('change', e => { const i = e.target.dataset.i; if (i === undefined) return; if (!e.target.value.trim()){ S.entries.splice(i,1); } save(); renderEntries(); });
+$('entries').addEventListener('click', e => { const i = e.target.dataset.del; if (i === undefined) return; S.entries.splice(+i,1); save(); renderEntries(); });
+function addEntries(list){
+  let added = 0;
+  for (const x of list){ if (S.entries.length >= MAX_ENTRIES) { toast('The wheel holds up to ' + MAX_ENTRIES + ' punishments.'); break; } const t = (x.t || '').trim(); if (!t) continue; S.entries.push({ t: t.slice(0,80), d: x.d || '' }); added++; }
+  save(); renderEntries(); return added;
+}
+$('addForm').addEventListener('submit', e => { e.preventDefault(); const v = $('newEntry').value.trim(); if (!v) return; addEntries([{ t: v }]); $('newEntry').value = ''; $('newEntry').focus(); });
+$('pasteBtn').onclick = () => { $('pasteBox').hidden = false; $('pasteText').focus(); };
+$('pasteCancel').onclick = () => { $('pasteBox').hidden = true; $('pasteText').value = ''; };
+$('pasteAdd').onclick = () => { const lines = $('pasteText').value.split('\n').map(s => s.replace(/^[\s\-*•\d.)]+/, '').trim()).filter(Boolean); const n = addEntries(lines.map(t => ({ t }))); $('pasteBox').hidden = true; $('pasteText').value = ''; toast('Added ' + n + ' punishment' + (n === 1 ? '' : 's') + '.'); };
+$('classicBtn').onclick = () => { S.entries = classics(); save(); renderEntries(); toast('Back to the 12 classics.'); };
+$('clearBtn').onclick = () => { const old = S.entries; S.entries = []; save(); renderEntries(); toast('Wheel cleared.', 'Undo', () => { S.entries = old; save(); renderEntries(); }); };
+$('shareWheelBtn').onclick = async () => {
+  if (S.entries.some(e => e.hidden)){ toast('Secret draft picks can\'t be shared until they\'re revealed.'); return; }
+  if (S.entries.length < 2){ toast('Add a few punishments first.'); return; }
+  const data = S.entries.map(e => e.d ? [e.t, e.d.slice(0,140)] : [e.t]);
+  const bytes = new TextEncoder().encode(JSON.stringify(data)); let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b));
+  const url = BASE.href + '#w=' + btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  shareOrCopy({ title: 'Our punishment wheel', text: 'Here\'s our last-place punishment wheel. Pick your poison:', url }, 'Wheel link copied. Paste it in the league chat.');
+};
+$('loserName').value = S.loser;
+$('loserName').addEventListener('input', e => { S.loser = e.target.value; save(); });
+
+async function shareOrCopy(data, copiedMsg){
+  if (navigator.share){ try { await navigator.share(data); return; } catch(e){ if (e && e.name === 'AbortError') return; } }
+  const text = [data.text, data.url].filter(Boolean).join(' ');
+  try { await navigator.clipboard.writeText(text); toast(copiedMsg || 'Copied to clipboard.'); }
+  catch(e){ window.prompt('Copy this:', text); }
+}
+$('shareBtn').onclick = () => {
+  if (!lastResult) return; const lg = leagueName();
+  const who = lastResult.loser ? lastResult.loser + "'s" : 'Our';
+  shareOrCopy({ title: 'Last-place punishment', text: `🏆 ${lg ? lg + ' · ' : ''}${who} last-place punishment: ${lastResult.t.toUpperCase()}${lastResult.d ? ' (' + lastResult.d + ')' : ''} The wheel has spoken.`, url: BASE.href }, 'Result copied. Paste it in the group chat.');
+};
+
+// ===== TABS =====
+const tabs = ['wheel','lib','draft','brand'];
+function showTab(name){ tabs.forEach(t => { $('t-' + t).setAttribute('aria-selected', t === name); $('p-' + t).classList.toggle('on', t === name); }); if (name !== 'brand' && brandPreview){ brandPreview = null; applyBrand(); } }
+tabs.forEach(t => $('t-' + t).addEventListener('click', () => showTab(t)));
+$('t-wheel').parentElement.addEventListener('keydown', e => { const i = tabs.findIndex(t => $('t-' + t).getAttribute('aria-selected') === 'true'); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : 3)) % 4]; showTab(n); $('t-' + n).focus(); } });
+
+// ===== LIBRARY =====
+const F = { tiers: new Set([1,2,3]) };
+$('fCat').innerHTML += Object.entries(CATS).map(([k,v]) => `<option value="${k}">${v}</option>`).join('');
+document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { const t = +c.dataset.tier; if (F.tiers.has(t)) F.tiers.delete(t); else F.tiers.add(t); c.setAttribute('aria-pressed', F.tiers.has(t)); renderLib(); }));
+['fSearch','fCat','fCost','fEffort','fWhere','fRemote'].forEach(id => $(id).addEventListener('input', renderLib));
+const FREE_PREVIEW = 6;
+function filtered(){
+  const q = $('fSearch').value.trim().toLowerCase(), cat = $('fCat').value, cost = $('fCost').value, eff = $('fEffort').value, where = $('fWhere').value, rem = $('fRemote').checked;
+  return LIB.filter(x => F.tiers.has(x.tier) && (!cat || x.c === cat) && (cost === '' || x.cost === +cost) && (eff === '' || x.eff === +eff) && (where === '' || x.pub === +where) && (!rem || x.rem) && (!q || (x.t + ' ' + x.d).toLowerCase().includes(q)));
+}
+function libCard(x){
+  const on = S.entries.some(e => e.t === x.t);
+  return `<li class="card"><h3>${esc(x.t)}<span class="tier t${x.tier}">${TIERS[x.tier]}</span></h3><button class="plus" data-add="${x.id}" ${on ? 'disabled aria-label="Already on the wheel"' : `aria-label="Add ${esc(x.t)} to the wheel"`}>${on ? '✓' : '+'}</button><p>${esc(x.d)}</p><div class="meta"><span>${CATS[x.c]}</span><span>${COSTS[x.cost]}</span><span>${EFFORTS[x.eff]}</span><span>${x.pub ? 'Public' : 'Private'}</span>${x.rem ? '<span>Remote OK</span>' : ''}</div></li>`;
+}
+function renderLib(){
+  const list = filtered();
+  $('libCount').textContent = list.length + ' of ' + LIB.length + ' punishments';
+  if (PAID){ $('libList').innerHTML = list.length ? list.map(libCard).join('') : '<li class="hint">Nothing matches. Loosen a filter.</li>'; return; }
+  const free = list.slice(0, FREE_PREVIEW), rest = list.slice(FREE_PREVIEW, FREE_PREVIEW + 2);
+  $('libList').innerHTML = free.map(libCard).join('') + (list.length > FREE_PREVIEW ? `<li class="locked-card"><b>+${list.length - FREE_PREVIEW} more punishments</b><p class="hint" style="margin:.3rem 0 .7rem">Unlock the full library, filters and one-tap wheel builder with League Pass.</p><button class="cta" type="button" data-unlock="library">Unlock League Pass · $4.99</button></li>` + rest.map(x => libCard(x).replace('class="card"', 'class="card blur" aria-hidden="true"')).join('') : '');
+}
+$('libList').addEventListener('click', e => {
+  const u = e.target.closest('[data-unlock]'); if (u){ openUnlock(u.dataset.unlock); return; }
+  const b = e.target.closest('[data-add]'); if (!b) return; const x = LIB[+b.dataset.add];
+  if (addEntries([{ t: x.t, d: x.d }])) { toast('Added "' + x.t + '" to the wheel.'); renderLib(); }
+});
+$('libBuild').onclick = () => {
+  if (!need('library')) return; const list = filtered(); if (list.length < 2){ toast('Loosen the filters: fewer than two punishments match.'); return; }
+  S.entries = shuffle(list).slice(0, 12).map(x => ({ t: x.t, d: x.d })); save(); renderEntries(); renderLib();
+  toast('New wheel: ' + S.entries.length + ' punishments from your filters.'); if (innerWidth < 920) window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+};
+
+// ===== BRANDING =====
+$('palettes').innerHTML = Object.entries(PALETTES).map(([k,p]) => `<button class="pal" type="button" data-pal="${k}" aria-pressed="false"><i>${p.map(c => `<s style="background:${c}"></s>`).join('')}</i>${k}</button>`).join('');
+function editBrand(mut){
+  if (PAID){ mut(brand); store(BRAND_KEY, brand); applyBrand(); }
+  else { brandPreview = brandPreview || Object.assign({}, brand); mut(brandPreview); applyBrand(); toast('Previewing your branding. League Pass applies it everywhere.', 'Unlock', () => openUnlock('brand')); }
+}
+document.querySelectorAll('.pal').forEach(b => b.addEventListener('click', () => editBrand(x => { x.palette = b.dataset.pal; })));
+$('useCustom').onclick = () => editBrand(x => { x.palette = 'custom'; x.custom = [$('c1').value, $('c2').value, $('c3').value]; });
+$('leagueName').addEventListener('change', () => editBrand(x => { x.league = $('leagueName').value.trim(); }));
+$('seasonYear').addEventListener('change', () => editBrand(x => { x.season = $('seasonYear').value.trim(); }));
+function applyBrand(){
+  const b = activeBrand();
+  $('leagueName').value = b.league || ''; $('seasonYear').value = b.season || '';
+  document.querySelectorAll('.pal').forEach(p => p.setAttribute('aria-pressed', p.dataset.pal === b.palette));
+  if (b.custom){ $('c1').value = b.custom[0]; $('c2').value = b.custom[1]; $('c3').value = b.custom[2]; }
+  const lg = (PAID || brandPreview) ? (b.league || '').trim() : '';
+  $('leagueBanner').textContent = lg; $('leagueBanner').classList.toggle('on', !!lg);
+  $('brandLockNote').hidden = PAID;
+  renderEntries();
+}
+
+// ===== PAYWALL =====
+const UNLOCK_COPY = {
+  library: 'Get all 150+ punishments with Mild, Medium and Savage tiers, smart filters and a one-tap wheel builder.',
+  cm: 'Commissioner Mode turns any TV into a full-screen reveal with drumroll, dramatic slow-down and confetti.',
+  cert: 'Make an official Certificate of Shame for your last-place manager. Download, print or share.',
+  card: 'Create a bold result card image to drop in the group chat.',
+  draft: 'Let every manager secretly add a punishment, then build the wheel from your league\'s own ideas.',
+  brand: 'Put your league name and colors on the wheel, the reveal and every certificate.',
+  default: 'Everything you need for an unforgettable last-place reveal.'
+};
+let lastFocus = null;
+function openModal(id){ lastFocus = document.activeElement; const m = $(id); m.classList.add('on'); m.setAttribute('aria-hidden','false'); const f = m.querySelector('input:not([disabled]),button.cta,button'); setTimeout(() => f && f.focus(), 30); }
+function closeModal(id){ const m = $(id); m.classList.remove('on'); m.setAttribute('aria-hidden','true'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+document.querySelectorAll('.modal').forEach(m => { m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-close]')) closeModal(m.id); }); });
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; const open = [...document.querySelectorAll('.modal.on')].pop(); if (open) closeModal(open.id); else if ($('cm').classList.contains('on') && !cmSpinning) exitCm(); });
+function openUnlock(feature){ $('uaSub').textContent = UNLOCK_COPY[feature] || UNLOCK_COPY.default; $('uaErr').textContent = ''; openModal('unlockModal'); }
+function need(feature){ if (PAID) return true; openUnlock(feature); return false; }
+function goCheckout(){ if (!LINKS.lifetime || LINKS.lifetime.startsWith('TODO')){ toast('Checkout opens soon. League Pass is almost ready!'); return; } location.href = LINKS.lifetime; }
+$('buyBtn').onclick = goCheckout;
+$('passBtn').onclick = () => { if (PAID) toast('League Pass is active on this device. Every feature is unlocked.'); else openUnlock('default'); };
+function setPaid(v){ PAID = v; document.body.classList.toggle('paid', v); $('passBtn').textContent = v ? '✓ League Pass' : 'League Pass'; if (v) brandPreview = null; applyBrand(); renderLib(); }
+$('uaForm').addEventListener('submit', async e => {
+  e.preventDefault(); const email = $('uaEmail').value.trim().toLowerCase(); if (!email) return;
+  const btn = $('uaSubmit'); btn.disabled = true; btn.textContent = 'Checking…'; $('uaErr').textContent = '';
+  try {
+    const r = await verifyAccess({ email });
+    if (r.active){ store(ACCESS_KEY, { email: r.email || email, checked: Date.now() }); setPaid(true); closeModal('unlockModal'); toast('League Pass unlocked! Every feature is open on this device.'); }
+    else $('uaErr').textContent = 'No League Pass found for that email. Use the email from your Stripe receipt.';
+  } catch(err){ $('uaErr').textContent = 'Couldn\'t reach the server. Check your connection and tap Unlock to retry.'; }
+  btn.disabled = false; btn.textContent = 'Unlock';
+});
+async function confirmSession(sid){
+  try {
+    const r = await verifyAccess({ session_id: sid });
+    if (r.active){ store(ACCESS_KEY, { email: r.email, checked: Date.now() }); setPaid(true); toast('Payment confirmed: League Pass unlocked! Library, Commissioner Mode, certificates and more are all open. On another device, use "Already bought?" with ' + (r.email || 'your email') + '.', null, null, 12000); }
+    else { toast('We couldn\'t confirm that payment yet. Enter the email you paid with to unlock.'); openUnlock('default'); }
+  } catch(e){ toast('Couldn\'t reach the server to confirm your payment.', 'Retry', () => confirmSession(sid)); }
+}
+async function boot(){
+  const p = new URLSearchParams(location.search);
+  const sid = p.get('session_id'), unlock = p.get('unlock');
+  if (sid || unlock){ p.delete('session_id'); p.delete('unlock'); const qs = p.toString(); history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '')); }
+  setPaid(PAID);
+  if (sid){ await confirmSession(sid); return; }
+  if (unlock){ if (PAID) toast('League Pass is already active on this device.'); else openUnlock('default'); }
+  const a = load(ACCESS_KEY);
+  if (a && a.email && !isMockPay() && Date.now() - (a.checked || 0) > RECHECK_MS){
+    try { const r = await verifyAccess({ email: a.email }); if (r.active) store(ACCESS_KEY, Object.assign(a, { checked: Date.now() })); else { localStorage.removeItem(ACCESS_KEY); setPaid(false); } }
+    catch(e){ /* offline: keep access */ }
+  }
+}
+
+// ===== SOUND TOGGLE =====
+$('soundBtn').onclick = () => { soundOn = !soundOn; $('soundBtn').setAttribute('aria-pressed', soundOn); $('soundBtn').textContent = soundOn ? '🔊' : '🔇'; if (soundOn){ ac(); tickSound(); } };
+
+// ===== COMMISSIONER MODE =====
+const cmCanvas = $('cmCanvas'), cmctx = cmCanvas.getContext('2d');
+let cmSize = 0, cmRot = 0, cmSpinning = false;
+function drawCm(){ drawWheel(cmctx, cmSize, S.entries, cmRot, { hub: '★' }); }
+function cmHeader(){ $('cmLeague').textContent = leagueName() || 'Fantasy League'; const l = S.loser.trim(); $('cmLoser').innerHTML = l ? 'Now sentencing: <b>' + esc(l) + '</b>' : 'Now sentencing: <b>last place</b>'; }
+$('cmBtn').onclick = () => {
+  if (!need('cm')) return; if (S.entries.length < 2){ toast('Add at least two punishments first.'); return; }
+  $('cm').classList.add('on'); document.body.style.overflow = 'hidden'; $('cmReveal').classList.remove('on'); cmHeader();
+  const el = document.documentElement; try { (el.requestFullscreen ? el.requestFullscreen({ navigationUI:'hide' }) : el.webkitRequestFullscreen && el.webkitRequestFullscreen()); } catch(e){}
+  requestAnimationFrame(() => { cmSize = sizeCanvas(cmCanvas); cmRot = rotation; drawCm(); $('cmGo').focus(); });
+};
+function exitCm(){ if (cmSpinning) return; drumrollStop(); $('cm').classList.remove('on'); document.body.style.overflow = ''; try { if (document.fullscreenElement) document.exitFullscreen(); else if (document.webkitFullscreenElement) document.webkitExitFullscreen(); } catch(e){} rotation = cmRot; redraw(); }
+$('cmExit').onclick = exitCm; $('cmClose').onclick = exitCm;
+$('cmSound').onclick = () => { cmSoundOn = !cmSoundOn; $('cmSound').setAttribute('aria-pressed', cmSoundOn); $('cmSound').textContent = cmSoundOn ? '🔊' : '🔇'; if (!cmSoundOn) drumrollStop(); };
+function cmSpin(){
+  if (cmSpinning || S.entries.length < 2) return;
+  cmSpinning = true; $('cmReveal').classList.remove('on'); $('cmGo').disabled = true; $('cmGo').textContent = 'Drumroll…'; cmHeader();
+  if (cmSoundOn){ ac(); drumrollStart(); }
+  spinTo({ duration: 11000, dramatic: true, getRot: () => cmRot, setRot: r => { cmRot = r; drawCm(); },
+    onTick: () => { pointerTick($('cmPointer')); if (cmSoundOn) tickSound(); },
+    onDone: idx => {
+      drumrollStop(); if (cmSoundOn){ crash(); setTimeout(sadTrombone, 700); }
+      cmSpinning = false; $('cmGo').disabled = false; $('cmGo').textContent = 'Spin again';
+      landed(idx, true); rotation = cmRot;
+      const l = lastResult; $('cmRevLoser').innerHTML = l.loser ? '<b>' + esc(l.loser) + '</b> must…' : 'Last place must…';
+      $('cmRevTitle').textContent = l.t; $('cmRevDesc').textContent = l.d; $('cmRevBy').textContent = l.by ? 'Suggested by ' + l.by : '';
+      setTimeout(() => { $('cmReveal').classList.add('on'); confetti(); $('cmAgain').focus(); }, reduceMotion ? 0 : 350);
+    } });
+}
+$('cmGo').onclick = cmSpin; $('cmAgain').onclick = cmSpin;
+cmCanvas.addEventListener('click', cmSpin);
+document.addEventListener('keydown', e => { if ($('cm').classList.contains('on') && e.key === ' ' && !$('cmReveal').classList.contains('on') && document.activeElement.tagName !== 'BUTTON'){ e.preventDefault(); cmSpin(); } });
+$('cmCert').onclick = () => openCert(); $('cmCard').onclick = () => openCard();
+
+function confetti(){
+  if (reduceMotion) return; const cv = $('confetti'), c = cv.getContext('2d'); cv.width = innerWidth; cv.height = innerHeight;
+  const cols = palette().concat(['#ffffff']); const P = Array.from({ length: 180 }, () => ({ x: innerWidth/2 + (Math.random()-.5)*innerWidth*0.3, y: innerHeight*0.45, vx: (Math.random()-.5)*16, vy: -Math.random()*16 - 4, s: 6 + Math.random()*8, r: Math.random()*6, vr: (Math.random()-.5)*.3, c: cols[Math.floor(Math.random()*cols.length)] }));
+  const t0 = performance.now();
+  (function f(now){ c.clearRect(0,0,cv.width,cv.height); P.forEach(p => { p.vy += .42; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; c.save(); c.translate(p.x,p.y); c.rotate(p.r); c.fillStyle = p.c; c.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); c.restore(); }); if (now - t0 < 3500) requestAnimationFrame(f); else c.clearRect(0,0,cv.width,cv.height); })(t0);
+}
+
+// ===== DRAFT =====
+let draft = null;
+$('draftStart').onclick = () => { if (!need('draft')) return; draft = { list: [], secret: $('dSecret').checked, credit: $('dCredit').checked }; draftEntry(); openModal('draftModal'); };
+function draftStep(id){ ['dsEntry','dsPass'].forEach(s => $(s).classList.toggle('on', s === id)); }
+function draftEntry(){ $('dsCount').textContent = 'Manager #' + (draft.list.length + 1); $('dName').value = ''; $('dIdea').value = ''; $('dErr').textContent = ''; draftStep('dsEntry'); setTimeout(() => $('dName').focus(), 30); }
+$('dInspire').onclick = () => { const x = LIB[randInt(LIB.length)]; $('dIdea').value = x.t + ': ' + x.d.replace(/\.$/, '').slice(0, 78 - x.t.length); };
+$('dLock').onclick = () => {
+  const name = $('dName').value.trim(), idea = $('dIdea').value.trim();
+  if (!name || !idea){ $('dErr').textContent = 'Add your name and a punishment.'; return; }
+  if (draft.list.length >= MAX_ENTRIES){ $('dErr').textContent = 'That\'s the maximum. Build the wheel!'; return; }
+  draft.list.push({ name, idea }); $('dsLocked').textContent = draft.list.length + ' punishment' + (draft.list.length === 1 ? '' : 's') + ' locked in: ' + draft.list.map(x => x.name).join(', ') + '.';
+  $('dBuild').disabled = draft.list.length < 2; $('dBuild').textContent = draft.list.length < 2 ? 'Need at least 2 managers' : 'Everyone\'s in · build the wheel'; draftStep('dsPass'); $('dNext').focus();
+};
+$('dNext').onclick = draftEntry;
+$('dBuild').onclick = () => {
+  if (draft.list.length < 2) return;
+  S.entries = shuffle(draft.list).map(x => ({ t: x.idea.slice(0,80), d: '', by: x.name, credit: draft.credit, hidden: draft.secret })); save();
+  closeModal('draftModal'); showTab('wheel'); renderEntries(); toast('Draft complete! ' + S.entries.length + ' punishments on the wheel' + (draft.secret ? ', all hidden until spun.' : '.'));
+  if (innerWidth < 920) window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+};
+
+// ===== CANVAS TEXT HELPERS =====
+async function fontsReady(){ try { await Promise.race([Promise.all(['72px Anton','40px "Crimson Text"','italic 40px "Crimson Text"','bold 40px "Crimson Text"','120px UnifrakturMaguntia','800 40px Archivo'].map(f => document.fonts.load(f))), new Promise(r => setTimeout(r, 2500))]); } catch(e){} }
+function fitText(c, text, maxW, maxLines, size, min, font){
+  let lines; for (let s = size; s >= min; s -= 2){ c.font = font(s); lines = wrapLines(c, text, maxW); if (lines.length <= maxLines && lines.every(l => c.measureText(l).width <= maxW)) return { lines, size: s }; }
+  c.font = font(min); lines = wrapLines(c, text, maxW); if (lines.length > maxLines){ lines = lines.slice(0, maxLines); lines[maxLines-1] = lines[maxLines-1].replace(/\s*\S*$/, '') + '…'; } return { lines, size: min };
+}
+function download(cv, name){ cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png'); }
+async function shareCanvas(cv, name, text){
+  const blob = await new Promise(r => cv.toBlob(r, 'image/png')); const file = new File([blob], name, { type: 'image/png' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })){ try { await navigator.share({ files: [file], text }); return; } catch(e){ if (e.name === 'AbortError') return; } }
+  download(cv, name); toast('Image downloaded. Drop it in the group chat.');
+}
+const slug = s => (s || 'punishment').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
+
+// ===== CERTIFICATE OF SHAME =====
+function openCert(){
+  if (!need('cert')) return;
+  const sel = $('cPun'); const opts = [...new Set([lastResult && lastResult.t, ...S.entries.filter(e => !e.hidden).map(e => e.t)].filter(Boolean))];
+  sel.innerHTML = opts.map(t => `<option>${esc(t)}</option>`).join('');
+  $('cLoser').value = $('cLoser').value || S.loser; $('cLeague').value = $('cLeague').value || brand.league || ''; $('cSeason').value = $('cSeason').value || brand.season || String(new Date().getFullYear());
+  if ($('cm').classList.contains('on')) exitCm();
+  openModal('certModal'); drawCert();
+}
+$('certBtn').onclick = openCert;
+['cLoser','cLeague','cSeason','cPun','cComm'].forEach(id => $(id).addEventListener('input', drawCert));
+async function drawCert(){
+  await fontsReady(); const cv = $('certCanvas'), c = cv.getContext('2d'), W = 2000, H = 1414;
+  const loser = $('cLoser').value.trim() || 'The Last-Place Manager', league = $('cLeague').value.trim() || 'Our Fantasy Football League', season = $('cSeason').value.trim();
+  const punT = $('cPun').value || 'A punishment of the league\'s choosing'; const pun = LIB.find(x => x.t === punT) || S.entries.find(x => x.t === punT) || {}; const desc = pun.d || '';
+  const pal = palette(), accent = '#b3261e', dark = '#1d1a16';
+  c.fillStyle = '#f6efdc'; c.fillRect(0,0,W,H);
+  const g = c.createRadialGradient(W/2,H/2,200,W/2,H/2,1300); g.addColorStop(0,'rgba(255,255,255,0.35)'); g.addColorStop(1,'rgba(150,110,50,0.22)'); c.fillStyle = g; c.fillRect(0,0,W,H);
+  c.strokeStyle = dark; c.lineWidth = 14; c.strokeRect(50,50,W-100,H-100); c.lineWidth = 4; c.strokeRect(82,82,W-164,H-164);
+  c.strokeStyle = accent; c.lineWidth = 3; c.setLineDash([2,14]); c.strokeRect(102,102,W-204,H-204); c.setLineDash([]);
+  // corner badges in league colors
+  [[130,130],[W-130,130],[130,H-130],[W-130,H-130]].forEach(([x,y],i) => { c.beginPath(); c.arc(x,y,34,0,Math.PI*2); c.fillStyle = pal[i % pal.length]; c.fill(); c.lineWidth = 5; c.strokeStyle = dark; c.stroke(); });
+  c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillStyle = dark;
+  c.font = '44px Anton, Impact, sans-serif'; const lt = (league + (season ? ' · ' + season + ' season' : '')).toUpperCase(); c.save(); if (c.letterSpacing !== undefined) c.letterSpacing = '6px'; c.fillText(lt, W/2, 230, W-420); c.restore();
+  c.font = '170px UnifrakturMaguntia, "Crimson Text", Georgia, serif'; c.fillStyle = accent; c.fillText('Certificate of Shame', W/2, 420, W-320);
+  c.fillStyle = dark; c.font = 'italic 46px "Crimson Text", Georgia, serif'; c.fillText('This document officially certifies that', W/2, 520);
+  const ln = fitText(c, loser, W-500, 1, 128, 70, s => `bold ${s}px "Crimson Text", Georgia, serif`); c.font = `bold ${ln.size}px "Crimson Text", Georgia, serif`; c.fillText(ln.lines[0], W/2, 650);
+  c.lineWidth = 3; c.beginPath(); c.moveTo(500,680); c.lineTo(W-500,680); c.stroke();
+  c.font = 'italic 44px "Crimson Text", Georgia, serif'; c.fillText('finished dead last and, by ruling of the wheel, is hereby sentenced to', W/2, 760, W-300);
+  const pt = fitText(c, punT.toUpperCase(), W-520, 2, 104, 60, s => `${s}px Anton, Impact, sans-serif`); c.fillStyle = accent; c.font = `${pt.size}px Anton, Impact, sans-serif`;
+  pt.lines.forEach((l,i) => c.fillText(l, W/2, 880 + i*pt.size*1.08)); let y = 880 + (pt.lines.length-1)*pt.size*1.08;
+  if (desc){ c.fillStyle = '#4a4238'; const dl = fitText(c, desc, W-640, 2, 40, 30, s => `italic ${s}px "Crimson Text", Georgia, serif`); dl.lines.forEach((l,i) => c.fillText(l, W/2, y + 70 + i*dl.size*1.2)); }
+  // signatures
+  c.fillStyle = dark; c.strokeStyle = dark; c.lineWidth = 3; const sy = 1220;
+  [[460,'League Commissioner',$('cComm').value.trim()],[W-460,'Date of Sentencing',new Date().toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'})]].forEach(([x,lab,val]) => {
+    c.beginPath(); c.moveTo(x-260,sy); c.lineTo(x+260,sy); c.stroke(); c.font = '30px Anton, Impact, sans-serif'; c.save(); if (c.letterSpacing !== undefined) c.letterSpacing = '3px'; c.fillText(lab.toUpperCase(), x, sy+48); c.restore();
+    if (val){ c.font = 'italic 54px "Crimson Text", Georgia, serif'; c.fillText(val, x, sy-16, 500); } });
+  // seal
+  c.save(); c.translate(W/2, 1215); c.rotate(-0.16); c.strokeStyle = accent; c.fillStyle = accent; c.lineWidth = 8; c.beginPath(); c.arc(0,0,118,0,Math.PI*2); c.stroke(); c.lineWidth = 3; c.beginPath(); c.arc(0,0,100,0,Math.PI*2); c.stroke();
+  c.font = '54px Anton, Impact, sans-serif'; c.textBaseline = 'middle'; c.fillText('LAST', 0, -22); c.fillText('PLACE', 0, 36);
+  c.font = '22px Anton, Impact, sans-serif'; const ring = '★ OFFICIAL ★ NO APPEALS ★ OFFICIAL ★ NO APPEALS '; for (let i=0;i<ring.length;i++){ c.save(); c.rotate(i/ring.length*Math.PI*2); c.fillText(ring[i], 0, -78); c.restore(); }
+  c.restore();
+}
+$('certDl').onclick = () => download($('certCanvas'), 'certificate-of-shame-' + slug($('cLoser').value) + '.png');
+$('certShare').onclick = () => shareCanvas($('certCanvas'), 'certificate-of-shame.png', 'Certificate of Shame 🏆');
+$('certPrint').onclick = () => { $('printImg').src = $('certCanvas').toDataURL('image/png'); setTimeout(() => window.print(), 150); };
+
+// ===== RESULT CARD =====
+function openCard(){ if (!need('card')) return; if (!lastResult){ toast('Spin the wheel first.'); return; } if ($('cm').classList.contains('on')) exitCm(); openModal('cardModal'); drawCard(); }
+$('cardBtn').onclick = openCard;
+async function drawCard(){
+  await fontsReady(); const cv = $('cardCanvas'), c = cv.getContext('2d'), W = 1080, H = 1350, pal = palette(), L = lastResult;
+  c.fillStyle = '#0e0f12'; c.fillRect(0,0,W,H);
+  c.save(); c.globalAlpha = .06; c.fillStyle = '#fff'; for (let x = -H; x < W; x += 70){ c.beginPath(); c.moveTo(x,H); c.lineTo(x+35,H); c.lineTo(x+35+H*.55,0); c.lineTo(x+H*.55,0); c.fill(); } c.restore();
+  // wheel peeking at the bottom
+  const off = document.createElement('canvas'); off.width = off.height = 900; drawWheel(off.getContext('2d'), 900, S.entries.length >= 2 ? S.entries.map(e => Object.assign({}, e, { hidden:false })) : [{t:''},{t:''},{t:''},{t:''},{t:''},{t:''}], 0.3, { hub:'★' });
+  c.globalAlpha = .9; c.drawImage(off, W/2 - 450, H - 380); c.globalAlpha = 1;
+  const lg = (leagueName() || 'Fantasy Football').toUpperCase();
+  c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+  c.font = '44px Anton, Impact, sans-serif'; const lw = Math.min(c.measureText(lg).width, W-180) + 50;
+  c.save(); c.translate(70, 90); c.transform(1,0,-0.14,1,0,0); c.fillStyle = '#ff3b2f'; c.fillRect(0,0,lw,70); c.restore();
+  c.fillStyle = '#fff'; c.fillText(lg, 95, 142, W-180);
+  c.fillStyle = '#f4f4ef'; c.font = '108px Anton, Impact, sans-serif'; c.fillText('LAST PLACE', 70, 290); c.fillStyle = pal[0] === '#f4f4ef' || lum(pal[0]) < .08 ? '#c6ff00' : pal[0]; c.fillText('PUNISHMENT', 70, 400);
+  c.fillStyle = '#a9adb7'; c.font = '800 40px Archivo, Arial, sans-serif'; c.fillText(L.loser ? 'Sentenced: ' + L.loser : 'The wheel has spoken:', 72, 480, W-140);
+  // punishment box
+  const box = { x: 60, y: 520, w: W-120 }; const tt = fitText(c, L.t.toUpperCase(), box.w-80, 3, 110, 56, s => `${s}px Anton, Impact, sans-serif`);
+  c.font = '800 34px Archivo, Arial, sans-serif'; const dl = L.d ? fitText(c, L.d, box.w-80, 3, 36, 28, s => `600 ${s}px Archivo, Arial, sans-serif`) : { lines: [], size: 0 };
+  const bh = 60 + tt.lines.length*tt.size*1.05 + (dl.lines.length ? 24 + dl.lines.length*dl.size*1.3 : 0) + 30;
+  c.fillStyle = '#c6ff00'; c.beginPath(); c.roundRect ? c.roundRect(box.x, box.y, box.w, bh, 26) : c.rect(box.x, box.y, box.w, bh); c.fill();
+  c.fillStyle = '#0e0f12'; c.font = `${tt.size}px Anton, Impact, sans-serif`; let y = box.y + 40 + tt.size*0.9;
+  tt.lines.forEach(l => { c.fillText(l, box.x+40, y); y += tt.size*1.05; });
+  if (dl.lines.length){ c.font = `600 ${dl.size}px Archivo, Arial, sans-serif`; c.fillStyle = '#1f2a00'; y += 4; dl.lines.forEach(l => { c.fillText(l, box.x+40, y); y += dl.size*1.3; }); }
+  if (L.by){ c.fillStyle = '#a9adb7'; c.font = '600 32px Archivo, Arial, sans-serif'; c.fillText('Suggested by ' + L.by, 72, box.y + bh + 52, W-140); }
+  c.fillStyle = '#0e0f12'; c.fillRect(0, H-80, W, 80); c.fillStyle = '#f4f4ef'; c.font = '34px Anton, Impact, sans-serif'; c.textAlign = 'center'; c.fillText('SPUN ON LAST PLACE WHEEL', W/2, H-28);
+}
+$('cardDl').onclick = () => download($('cardCanvas'), 'last-place-punishment-' + slug(lastResult && lastResult.t) + '.png');
+$('cardShare').onclick = () => shareCanvas($('cardCanvas'), 'last-place-punishment.png', 'The wheel has spoken 🏆');
+
+// ===== MISC =====
+$('copyRules').onclick = async () => { try { await navigator.clipboard.writeText($('ruleTemplate').innerText); toast('Rules copied. Paste them in your league constitution.'); } catch(e){ toast('Select the text and copy it manually.'); } };
+
+// ===== INIT =====
+applyBrand(); renderHistory(); renderLib();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => redraw());
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy – Last Place Wheel</title>
+<meta name="description" content="What Last Place Wheel stores: your wheel stays on your device. Payments are handled by Stripe.">
+<link rel="canonical" href="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/privacy/">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0e0f12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Last Place Wheel">
+<meta property="og:url" content="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/privacy/">
+<meta property="og:title" content="Privacy – Last Place Wheel">
+<meta property="og:description" content="What Last Place Wheel stores: your wheel stays on your device. Payments are handled by Stripe.">
+<meta property="og:image" content="https://oferaltman11-spec.github.io/fantasy-punishment-wheel/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy", "url": "https://oferaltman11-spec.github.io/fantasy-punishment-wheel/privacy/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f12;--bg2:#15171c;--panel:#17191e;--line:#2a2d35;--ink:#0e0f12;--text:#f4f4ef;--muted:#a9adb7;--lime:#c6ff00;--lime-d:#a8d900;--red:#ff3b2f;--orange:#ff8a00;--display:'Anton','Impact','Arial Narrow',sans-serif;--body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.6;background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 28px,transparent 28px 56px)}
+a{color:var(--lime)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.1rem}
+header.top{display:flex;align-items:center;gap:.6rem;padding:.7rem 0;border-bottom:2px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--text);margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.35rem;text-transform:uppercase;line-height:1}
+.brand b span{color:var(--lime)}
+.back{color:var(--ink);background:var(--lime);text-decoration:none;font-weight:800;font-size:.85rem;padding:.5rem .8rem;border-radius:6px;white-space:nowrap}
+.navl{color:var(--text);text-decoration:none;font-weight:600;font-size:.9rem;padding:.45rem .6rem}
+@media (max-width:560px){.navl{display:none}.brand b{font-size:1.1rem}}
+main{padding:2rem 0 1rem}
+.article{max-width:780px}
+.eyebrow{font-weight:800;font-size:.75rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--red)}
+h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,5vw,3rem);line-height:1.02;margin:.3rem 0 .8rem}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.8rem;line-height:1.05;margin:2.2rem 0 .6rem}
+h3{font-size:1.05rem;font-weight:800;margin:1.2rem 0 .4rem}
+p,li{color:#d3d6dc;margin-bottom:.6rem}
+.lead{font-size:1.08rem;color:#e6e8ec}
+ol,ul{padding-left:1.3rem}
+.ideas li{margin-bottom:.75rem}
+.ideas b{color:var(--text)}
+.m{display:block;font-size:.78rem;color:var(--muted)}
+.tier{font-weight:800;font-size:.9rem;text-transform:uppercase;letter-spacing:.5px;border-radius:6px;padding:2px 10px;vertical-align:4px;font-family:var(--body)}
+.tier.t1{background:#7fd1ff22;color:#7fd1ff}.tier.t2{background:#ff8a0022;color:var(--orange)}.tier.t3{background:#ff3b2f22;color:var(--red)}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.jump a{border:2px solid var(--line);border-radius:20px;padding:.2rem .8rem;text-decoration:none;font-weight:800;font-size:.82rem;color:var(--text)}
+.safe{background:#c6ff000f;border:2px solid #c6ff0040;border-radius:12px;padding:.9rem 1rem;margin:1.2rem 0;color:#d3d6dc}
+.safe b{color:var(--lime)}
+.template{background:var(--panel);border-left:4px solid var(--lime);border-radius:8px;padding:.9rem 1rem;font-size:.95rem;color:#e6e8ec}
+.cta-box{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:1.2rem;margin:1.8rem 0;text-align:center}
+.cta-box b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.5rem;display:block}
+.cta{display:inline-block;background:var(--lime);color:var(--ink);border:0;border-radius:10px;padding:.8rem 1.3rem;font-weight:800;font-size:1rem;text-decoration:none;box-shadow:0 4px 0 var(--lime-d);cursor:pointer;font-family:inherit}
+.cta:hover{filter:brightness(1.06)}
+.cta.outline{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
+details{border-top:1px solid var(--line);padding:.85rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:.5rem}
+footer.bottom{border-top:2px solid var(--line);margin-top:2.5rem;padding:1.4rem 0 2.4rem;font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between}
+footer.bottom nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+footer.bottom a{color:var(--muted)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="" width="34" height="34"><b>Last Place <span>Wheel</span></b></a>
+    <a class="navl" href="../ideas/">Ideas</a><a class="navl" href="../pricing/">Pricing</a>
+    <a class="back" href="../">Spin the wheel</a>
+  </header>
+  <main class="article">
+
+<h1>Privacy</h1>
+<p>Short version: your league's data stays on your device.</p>
+<h2>What stays on your device</h2>
+<p>Your punishments, the loser's name, spin history, league branding and draft suggestions are saved in your browser's local storage so they're there next time. They are never sent to us. Clearing your browser data removes them.</p>
+<h2>Payments</h2>
+<p>League Pass is sold through Stripe. Stripe processes your card and email; we never see your card details. To unlock League Pass, the site sends your checkout session ID or the email you paid with to our small verification service, which asks Stripe whether a League Pass purchase exists. The result is remembered in your browser so you don't have to re-enter it, and re-checked about once a day.</p>
+<h2>Images and certificates</h2>
+<p>Certificates of Shame and result cards are drawn in your browser. They are not uploaded anywhere unless you choose to share them.</p>
+<h2>No tracking</h2>
+<p>We don't use analytics, ad trackers or tracking cookies. Fonts are loaded from Google Fonts, which receives your IP address as part of a normal web request.</p>
+<h2>Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:riggedwheel@yahoo.com">riggedwheel@yahoo.com</a>.</p>
+<p><i>Last updated December 2026.</i></p>
+
+  </main>
+  <footer class="bottom">
+    <nav aria-label="Footer"><a href="../">Punishment wheel</a><a href="../ideas/">Punishment ideas</a><a href="../pricing/">Pricing</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="mailto:riggedwheel@yahoo.com">Contact</a></nav>
+    <span>© 2026 Last Place Wheel · Not affiliated with any sports league or fantasy platform.</span>
+  </footer>
+</div>
+
+</body>
+</html>
