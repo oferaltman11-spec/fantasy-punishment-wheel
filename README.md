@@ -26,7 +26,7 @@ Add the League Pass `prod_` ID to `SITES.punish.products` in the Worker.
 Unlock flow (model A verify, one plan):
 - After paying, the visitor returns with `?session_id=`. The page calls `POST /verify` and stores `localStorage.punish_access = {email, checked}`.
 - Returning visitors use the "Already bought?" email form, either in the unlock modal or at `/?unlock=1`.
-- The stored email is re-checked once every 24 h. If the server says it is inactive (for example after a refund), the features lock again.
+- The stored email is re-checked once every 24 h. If the server says it is inactive (for example if a payment is reversed), the features lock again.
 - For local testing, add `?mockpay=1` to treat the visitor as paid.
 
 ## Files
