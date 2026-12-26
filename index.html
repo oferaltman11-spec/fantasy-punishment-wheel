@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Fantasy Football Punishment Wheel – Spin Last Place's Fate | Last Place Wheel</title>
-<meta name="description" content="Free fantasy football punishment wheel. Spin 12 classic last-place punishments or your own list, with a fair random spin. Unlock 150+ punishment ideas, a big-screen reveal and a Certificate of Shame.">
+<title>Fantasy Football Punishment Wheel – Spin Last Place's Fate</title>
+<meta name="description" content="Free fantasy football punishment wheel: spin 12 classic last-place punishments or your own list. 150+ ideas, big-screen reveal and a Certificate of Shame.">
 <link rel="canonical" href="https://mosaicstudioshq.com/fantasy-punishment-wheel/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -25,9 +25,9 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Last Place Wheel", "alternateName": "Fantasy Punishment Wheel", "url": "https://mosaicstudioshq.com/fantasy-punishment-wheel/" },
     { "@type": "WebApplication", "name": "Fantasy Football Punishment Wheel", "url": "https://mosaicstudioshq.com/fantasy-punishment-wheel/",
       "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any (runs in your web browser)",
+      "publisher": {"@type": "Organization", "@id": "https://mosaicstudioshq.com/#org", "name": "Mosaic Studios", "url": "https://mosaicstudioshq.com/", "logo": "https://mosaicstudioshq.com/icon-512.png"}, "isPartOf": { "@id": "https://mosaicstudioshq.com/#website" },
       "description": "A spinner wheel for picking your fantasy football league's last-place punishment, with a library of 150+ punishment ideas, a commissioner big-screen reveal and a printable Certificate of Shame.",
       "offers": [
         { "@type": "Offer", "name": "Free punishment wheel", "price": "0", "priceCurrency": "USD" },
@@ -118,7 +118,7 @@ body.paid .lock{display:none}
 @keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
 .result::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:repeating-linear-gradient(115deg,var(--lime) 0 14px,var(--ink) 14px 28px)}
 .kicker{font-weight:800;font-size:.72rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--red)}
-.result h2{font-family:var(--display);font-weight:400;font-size:1.9rem;text-transform:uppercase;line-height:1.05;margin:.2rem 0 .35rem}
+.result .res-title{font-family:var(--display);font-weight:400;font-size:1.9rem;text-transform:uppercase;line-height:1.05;margin:.2rem 0 .35rem}
 .result p{color:#d6d8de;font-size:.93rem}
 .result .by{color:var(--muted);font-size:.8rem;margin-top:.3rem}
 .result .acts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
@@ -167,7 +167,7 @@ textarea.field{min-height:120px;resize:vertical}
 .card .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.3rem;font-size:.7rem;color:var(--muted)}
 .card .meta span{border:1px solid var(--line);border-radius:4px;padding:0 .35rem}
 .tier{font-weight:800;font-size:.66rem;text-transform:uppercase;letter-spacing:.5px;border-radius:4px;padding:1px 6px;margin-left:.3rem;vertical-align:2px}
-.tier.t1{background:#7fd1ff22;color:#7fd1ff}.tier.t2{background:#ff8a0022;color:var(--orange)}.tier.t3{background:#ff3b2f22;color:var(--red)}
+.tier.t1{background:#7fd1ff22;color:#7fd1ff}.tier.t2{background:#ff8a0022;color:var(--orange)}.tier.t3{background:#ff3b2f22;color:#ff6a60}
 .card .plus{background:none;border:2px solid var(--line);color:var(--lime);border-radius:8px;width:36px;height:36px;font-size:1.2rem;font-weight:800}
 .card .plus:hover{border-color:var(--lime)}
 .card .plus[disabled]{color:var(--muted);cursor:default}
@@ -198,7 +198,7 @@ label.lbl{display:block;font-weight:800;font-size:.72rem;text-transform:uppercas
 .x:hover{color:#fff;background:#ffffff12}
 .ua{text-align:center}
 .ua .badge{width:64px;height:64px;margin:0 auto .6rem;border-radius:50%;display:grid;place-items:center;font-size:1.9rem;background:#c6ff0016;border:2px solid var(--lime)}
-.ua h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1}
+.ua .ua-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1}
 .ua .sub{color:var(--muted);font-size:.92rem;margin:.4rem auto .9rem;max-width:330px}
 .perks{list-style:none;text-align:left;display:grid;gap:.4rem;max-width:330px;margin:0 auto 1.1rem;font-size:.88rem}
 .perks li{padding-left:1.5rem;position:relative}
@@ -230,7 +230,7 @@ label.lbl{display:block;font-weight:800;font-size:.72rem;text-transform:uppercas
 .cm-top{position:absolute;top:1rem;right:1rem;display:flex;gap:.5rem;z-index:5}
 .cm-head{text-align:center;z-index:1}
 .cm-league{display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:2px;font-size:clamp(1rem,2.4vh,1.6rem);background:var(--red);color:#fff;padding:.1rem 1rem;transform:skew(-8deg)}
-.cm-head h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,6vh,4.2rem);line-height:1;margin-top:.4rem}
+.cm-head .cm-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,6vh,4.2rem);line-height:1;margin-top:.4rem}
 .cm-loser{font-size:clamp(1rem,2.6vh,1.6rem);color:var(--muted);margin-top:.2rem}
 .cm-loser b{color:var(--lime)}
 .cm-wheel{position:relative;width:min(62vh,88vw);aspect-ratio:1;z-index:1}
@@ -248,7 +248,7 @@ label.lbl{display:block;font-weight:800;font-size:.72rem;text-transform:uppercas
 
 /* draft */
 .draft-step{display:none}.draft-step.on{display:block}
-.draft-step h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.8rem;line-height:1.05}
+.draft-step .ds-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.8rem;line-height:1.05}
 .pass-screen{text-align:center;padding:1rem 0}
 .pass-screen .big{font-size:3.4rem}
 
@@ -293,6 +293,8 @@ footer.bottom{border-top:2px solid var(--line);margin-top:2rem;padding:1.4rem 0 
 footer.bottom nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
 footer.bottom a{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.more-tools{margin-top:28px;padding-top:16px;border-top:1px solid var(--mt-line,rgba(128,128,128,.25));font-size:.85rem}.more-tools .mt-h{font-weight:700;margin:0 0 6px;color:inherit}.more-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 16px}.more-tools li{margin:0;padding:0}.more-tools a{display:inline-block;min-height:24px;padding:3px 0;line-height:18px}
+.more-tools{color:var(--muted);border-top:0;padding-top:0;margin-top:2.5rem}.more-tools a{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -326,7 +328,7 @@ footer.bottom a{color:var(--muted)}
       </div>
       <div class="result" id="result" aria-live="polite">
         <div class="kicker">The wheel has spoken</div>
-        <h2 id="resTitle"></h2>
+        <div class="res-title" id="resTitle"></div>
         <p id="resDesc"></p>
         <div class="by" id="resBy"></div>
         <div class="acts">
@@ -419,7 +421,7 @@ footer.bottom a{color:var(--muted)}
     </ol>
 
     <h2>Fantasy football punishment ideas</h2>
-    <p>Need inspiration? Here's a taste of the 150+ ideas in the League Pass library, sorted from "they'll laugh it off" to "they'll talk about it for years." See <a href="ideas/">the full list of fantasy football punishment ideas</a> for more.</p>
+    <p>Need inspiration? Here's a taste of the 150+ ideas in the League Pass library, sorted from "they'll laugh it off" to "they'll talk about it for years." See <a href="ideas/">100+ fantasy football punishments for 2026</a>, grouped into mild, public, food, costume, draft-day and remote-league ideas.</p>
     <div class="idea-tiers">
       <div><h3><span class="tier t1">Mild</span></h3><ul><li>League-picked profile pic for a week</li><li>Power ballad at karaoke night</li><li>Love poem to the champion</li><li>Kids' menu at the league dinner</li></ul></div>
       <div><h3><span class="tier t2">Medium</span></h3><ul><li>Draft in a costume the league picks</li><li>Pick last in round one next year</li><li>Costume 5K</li><li>League butler on draft night</li></ul></div>
@@ -429,6 +431,7 @@ footer.bottom a{color:var(--muted)}
     <h2>How to run the last-place reveal</h2>
     <p>The punishment lands harder with an audience. Save the spin for your league's end-of-season dinner, the next draft or a video call. Connect a laptop to the TV, type the loser's name and start <b>Commissioner Mode</b>: the wheel goes full screen with a drumroll and a long, crawling slow-down before the verdict slams onto the screen. Let the loser press the button themselves, because it's funnier that way and nobody can claim the commissioner fixed it.</p>
     <p>Long-distance league? Share your screen on a video call, and filter the library to punishments that can be done remotely. Running a punishment draft? Have each manager add their idea on one phone before the reveal, with suggestions hidden until they're spun.</p>
+    <p>Turning the reveal into a party? Before the spin, make last place sit a <a href="https://mosaicstudioshq.com/lie-detector-prank/">lie detector test prank</a> about their worst trades and benchings, or let everyone race for the commissioner job next year with an <a href="https://mosaicstudioshq.com/duck-race/">online duck race</a>.</p>
 
     <h2>League rule template: last-place punishment</h2>
     <p>Put it in your league constitution <i>before</i> the season starts, when everyone still thinks they won't finish last. Copy, paste and edit:</p>
@@ -452,9 +455,10 @@ footer.bottom a{color:var(--muted)}
     <details><summary>I bought League Pass on my phone. How do I use it on my laptop?</summary><p>Open any locked feature on the other device, choose "Already bought?" and enter the email you paid with. League Pass is yours for life on any device.</p></details>
   </article>
 
+  <nav class="more-tools" aria-label="More free tools from Mosaic Studios"><p class="mt-h">More free tools from Mosaic Studios</p><ul><li><a href="https://wheelrigger.com/">Rigged wheel spinner</a></li><li><a href="https://mosaicstudioshq.com/rigged-coin-flip/">Rigged coin flip</a></li><li><a href="https://mosaicstudioshq.com/rigged-dice-roller/">Rigged dice roller</a></li><li><a href="https://mosaicstudioshq.com/duck-race/">Online duck race</a></li><li><a href="https://mosaicstudioshq.com/lie-detector-prank/">Lie detector test prank</a></li><li><a href="https://mosaicstudioshq.com/scratch-off-reveal/">Scratch off reveal cards</a></li><li><a href="https://mosaicstudioshq.com/open-when-letters/">Open when letters</a></li><li><a href="https://mosaicstudioshq.com/personalized-crossword/">Personalized crossword puzzle</a></li><li><a href="https://mosaicstudioshq.com/digital-advent-calendar/">Digital advent calendar</a></li><li><a href="https://mosaicstudioshq.com/">All Mosaic Studios tools</a></li></ul></nav>
   <footer class="bottom">
     <nav aria-label="Footer"><a href="ideas/">Punishment ideas</a><a href="pricing/">Pricing</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:mosaicstudiosinfo@yahoo.com">Contact</a></nav>
-    <span>© 2026 Last Place Wheel · Not affiliated with any sports league or fantasy platform.</span>
+    <span>© 2026 Last Place Wheel · A <a href="https://mosaicstudioshq.com/">Mosaic Studios</a> tool · Not affiliated with any sports league or fantasy platform.</span>
   </footer>
 </div>
 
@@ -463,7 +467,7 @@ footer.bottom a{color:var(--muted)}
   <div class="sheet ua" role="dialog" aria-modal="true" aria-labelledby="uaTitle">
     <button class="x" type="button" data-close aria-label="Close">×</button>
     <div class="badge" aria-hidden="true">🏆</div>
-    <h2 id="uaTitle">Unlock League Pass</h2>
+    <div class="ua-title" id="uaTitle">Unlock League Pass</div>
     <p class="sub" id="uaSub">Everything you need for an unforgettable last-place reveal.</p>
     <ul class="perks">
       <li>150+ punishments: Mild, Medium &amp; Savage, with filters</li>
@@ -489,7 +493,7 @@ footer.bottom a{color:var(--muted)}
     <button class="x" type="button" data-close aria-label="Close">×</button>
     <div class="draft-step on" id="dsEntry">
       <div class="kicker" id="dsCount">Manager #1</div>
-      <h2 id="draftH">Add your punishment</h2>
+      <div class="ds-title" id="draftH">Add your punishment</div>
       <p class="hint" style="font-size:.85rem">Nobody else should see this screen. Your idea stays hidden until it's spun.</p>
       <label class="lbl" for="dName">Your name</label>
       <input class="field" id="dName" maxlength="30" autocomplete="off">
@@ -501,7 +505,7 @@ footer.bottom a{color:var(--muted)}
     </div>
     <div class="draft-step pass-screen" id="dsPass">
       <div class="big" aria-hidden="true">📱➡️</div>
-      <h2>Pass the phone</h2>
+      <div class="ds-title">Pass the phone</div>
       <p class="hint" id="dsLocked" style="font-size:.95rem"></p>
       <div class="btns" style="justify-content:center"><button class="cta" type="button" id="dNext">I'm the next manager</button></div>
       <div class="btns" style="justify-content:center"><button class="btn" type="button" id="dBuild">Everyone's in · build the wheel</button></div>
@@ -513,7 +517,7 @@ footer.bottom a{color:var(--muted)}
 <div class="modal" id="certModal" aria-hidden="true">
   <div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="certH">
     <button class="x" type="button" data-close aria-label="Close">×</button>
-    <h2 class="pane-title" id="certH">Certificate of Shame</h2>
+    <div class="pane-title" id="certH">Certificate of Shame</div>
     <div class="cert-grid">
       <div>
         <label class="lbl" for="cLoser">Last-place manager</label><input class="field" id="cLoser" maxlength="40">
@@ -533,7 +537,7 @@ footer.bottom a{color:var(--muted)}
 <div class="modal" id="cardModal" aria-hidden="true">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cardH" style="max-width:480px">
     <button class="x" type="button" data-close aria-label="Close">×</button>
-    <h2 class="pane-title" id="cardH">Group-chat card</h2>
+    <div class="pane-title" id="cardH">Group-chat card</div>
     <canvas id="cardCanvas" class="preview" width="1080" height="1350" aria-label="Result card preview"></canvas>
     <div class="btns"><button class="cta" type="button" id="cardShare" style="width:auto;padding:.7rem 1.1rem">📤 Share image</button><button class="btn" type="button" id="cardDl">⬇️ Download</button></div>
   </div>
@@ -544,7 +548,7 @@ footer.bottom a{color:var(--muted)}
   <div class="cm-top"><button class="icon-btn" type="button" id="cmSound" aria-pressed="true" aria-label="Sound">🔊</button><button class="btn" type="button" id="cmExit">Exit ✕</button></div>
   <div class="cm-head">
     <div class="cm-league" id="cmLeague">Fantasy League</div>
-    <h2>Last Place Punishment</h2>
+    <div class="cm-title">Last Place Punishment</div>
     <div class="cm-loser" id="cmLoser"></div>
   </div>
   <div class="cm-wheel">
